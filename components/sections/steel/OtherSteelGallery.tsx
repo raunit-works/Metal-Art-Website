@@ -4,6 +4,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { X } from 'lucide-react';
 import { OtherSteelImage } from '@/lib/data/steel/other-project-images';
+import { getOptimizedImage, getVariantUrl } from '@/lib/image-manifest/loader';
 
 interface OtherSteelGalleryProps {
   images: OtherSteelImage[];
@@ -45,12 +46,9 @@ export function OtherSteelGallery({ images, initialIndex, onClose }: OtherSteelG
         className="relative max-w-full max-h-[85vh] aspect-auto flex items-center justify-center"
         onClick={(e) => e.stopPropagation()}
       >
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src={currentImage.src}
-          alt={currentImage.alt || currentImage.title}
-          className="max-w-[90vw] max-h-[80vh] object-contain rounded-lg shadow-2xl border border-white/10"
-        />
+        {(() => { const o=getOptimizedImage(currentImage.src); const s=(o?.fullscreen?getVariantUrl(o.fullscreen):undefined)||currentImage.src; const ss=o?.variants?.map(v=>`${getVariantUrl(v)} ${v.width}w`).join(', '); return (
+        <img src={s} srcSet={ss} sizes="90vw" alt={currentImage.alt || currentImage.title} className="max-w-[90vw] max-h-[80vh] object-contain rounded-lg shadow-2xl border border-white/10" decoding="async" />
+        ); })()}
       </motion.div>
     </motion.div>
   );

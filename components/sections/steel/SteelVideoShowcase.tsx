@@ -20,6 +20,10 @@ export function SteelVideoShowcase() {
       (entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
+            if (!video.src) {
+              const ds = video.getAttribute('data-src');
+              if (ds) { video.src = ds; video.load(); }
+            }
             if (isPlaying) {
               const playPromise = video.play();
               if (playPromise !== undefined) {
@@ -115,12 +119,13 @@ export function SteelVideoShowcase() {
           {/* HTML5 Video element */}
           <motion.video
             ref={videoRef}
-            src="/images/steel/video/steel-video.mp4"
+            data-src="/images/steel/video/steel-video.mp4"
+            poster="/images-optimized/steel/services/metal-portal__w960.webp"
             autoPlay
             muted
             loop
             playsInline
-            preload="auto"
+            preload="none"
             onCanPlay={() => setIsVideoLoaded(true)}
             initial={{ scale: 1.03 }}
             whileInView={{ scale: 1 }}

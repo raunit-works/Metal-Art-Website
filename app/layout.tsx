@@ -6,10 +6,11 @@ import {
   Great_Vibes,
 } from 'next/font/google';
 import dynamic from 'next/dynamic';
-import { GoogleAnalytics } from '@next/third-parties/google';
+import { AnalyticsGate } from '@/components/shared/AnalyticsGate';
 
 import { Navbar } from '@/components/shared/Navbar';
 import { Footer } from '@/components/shared/Footer';
+import SmoothScroll from '@/components/shared/SmoothScroll';
 import {
   OrganizationJsonLd,
   LocalBusinessJsonLd,
@@ -18,11 +19,6 @@ import {
 
 const CustomCursor = dynamic(
   () => import('@/components/shared/CustomCursor'),
-  { ssr: false }
-);
-
-const SmoothScroll = dynamic(
-  () => import('@/components/shared/SmoothScroll'),
   { ssr: false }
 );
 
@@ -157,7 +153,7 @@ export default function RootLayout({
 
           <WhatsAppButton />
         </SmoothScroll>
-        <GoogleAnalytics gaId="G-JNTECK00HN" />
+        <AnalyticsGate />
       </body>
     </html>
   );

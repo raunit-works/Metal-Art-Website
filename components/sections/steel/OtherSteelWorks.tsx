@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import Image from 'next/image';
+import { getOptimizedImage, getVariantUrl } from '@/lib/image-manifest/loader';
 import { SectionReveal } from '@/components/shared/SectionReveal';
 import { otherSteelImages } from '@/lib/data/steel/other-project-images';
 import { OtherSteelGallery } from './OtherSteelGallery';
@@ -80,14 +80,9 @@ export function OtherSteelWorks() {
               {/* Image component with skeleton shimmer loader */}
               <div className="absolute inset-0 w-full h-full bg-white/5 animate-pulse z-0" />
               
-              <Image
-                src={image.src}
-                alt={image.alt}
-                fill
-                sizes="(max-width: 640px) 100vw, (max-width: 768px) 50vw, (max-width: 1024px) 33vw, 25vw"
-                className="object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03]"
-                loading="lazy"
-              />
+              {(() => { const o=getOptimizedImage(image.src); const s=(o?.thumb?getVariantUrl(o.thumb):undefined)||image.src; const ss=o?.variants?.map(v=>`${getVariantUrl(v)} ${v.width}w`).join(', '); return (
+              <img src={s} srcSet={ss} alt={image.alt} sizes="(max-width: 640px) 100vw, (max-width: 768px) 50vw, (max-width: 1024px) 33vw, 25vw" className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03]" loading="lazy" decoding="async" />
+              ); })()}
             </motion.div>
           ))}
         </motion.div>

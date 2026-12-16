@@ -222,7 +222,7 @@ export function CoursesCertificationSection() {
               {/* Student Artwork 1 — fills empty space */}
               <div className="col-span-6 relative aspect-square rounded-[16px] overflow-hidden border border-[#E8E4DD] hover:border-[#B08D57]/40 group bg-[#FCFBF8] shadow-[0_10px_30px_rgba(13,19,33,0.05)] transition-all duration-300 hover:-translate-y-1">
                 <Image
-                  src="/images/arts/student-works/stu-work.jpeg"  
+                  src="/images-optimized/arts/student-works/stu-work__w960.webp"
                   alt="Student artwork — pencil sketch drawing"
                   fill
                   sizes="(max-width: 768px) 50vw, 20vw"
@@ -235,7 +235,7 @@ export function CoursesCertificationSection() {
               {/* Student Artwork 2 — fills empty space */}
               <div className="col-span-6 relative aspect-square rounded-[16px] overflow-hidden border border-[#E8E4DD] hover:border-[#B08D57]/40 group bg-[#FCFBF8] shadow-[0_10px_30px_rgba(13,19,33,0.05)] transition-all duration-300 hover:-translate-y-1">
                 <Image
-                  src="/images/arts/student-works/0013.jpg"
+                  src="/images-optimized/arts/student-works/0013__w960.webp"
                   alt="Student artwork — color composition study"
                   fill
                   sizes="(max-width: 768px) 50vw, 20vw"
@@ -264,12 +264,13 @@ export function CoursesCertificationSection() {
                   
                   {/* Mini looping video background as thumbnail */}
                   <video
-                    src="/images/arts/certificate/student-drawing-class-1.mp4"
-                    autoPlay
+                    data-src="/images/arts/certificate/student-drawing-class-1.mp4"
                     muted
                     loop
                     playsInline
+                    preload="none"
                     className="w-full h-full object-cover opacity-60 group-hover:opacity-85 transition-opacity duration-300"
+                    ref={(el)=>{ if(el){ const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting && !el.src){const ds=el.getAttribute('data-src'); if(ds){el.src=ds; el.load(); el.play().catch(()=>{});} io.disconnect();}})},{threshold:0.2}); io.observe(el);} }}
                   />
                   
                   {/* Play circle overlay */}
@@ -294,12 +295,13 @@ export function CoursesCertificationSection() {
                   <div className="absolute inset-0 bg-white/5 animate-pulse group-hover:bg-white/10 transition-colors duration-300" />
                   
                   <video
-                    src="/images/arts/certificate/student-drawing-class-2.mp4"
-                    autoPlay
+                    data-src="/images/arts/certificate/student-drawing-class-2.mp4"
                     muted
                     loop
                     playsInline
+                    preload="none"
                     className="w-full h-full object-cover opacity-60 group-hover:opacity-85 transition-opacity duration-300"
+                    ref={(el)=>{ if(el){ const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting && !el.src){const ds=el.getAttribute('data-src'); if(ds){el.src=ds; el.load(); el.play().catch(()=>{});} io.disconnect();}})},{threshold:0.2}); io.observe(el);} }}
                   />
                   
                   <div className="absolute inset-0 flex items-center justify-center bg-[#0D1321]/20 group-hover:bg-[#0D1321]/40 transition-colors duration-300">

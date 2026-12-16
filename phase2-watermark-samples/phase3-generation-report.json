@@ -1,0 +1,11 @@
+{
+  "items": 200,
+  "variants": 877,
+  "variant_bytes": 98003252,
+  "generated": 63,
+  "skipped": 0,
+  "errors": [],
+  "font_path": "C:\\Windows\\Fonts\\segoeui.ttf",
+  "config_hash": "3dfbb8a5b21085d22c4b0573f71ddc1b9bdd641754e7e7f3ff1689bd616dbc36",
+  "source_input": "phase2-watermark-samples\\phase3-backup-manifest.json"
+}

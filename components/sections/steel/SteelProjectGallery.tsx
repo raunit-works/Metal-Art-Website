@@ -1,25 +1,36 @@
-'use client';
+﻿'use client';
 
-import React, { useState, useEffect, useRef, useCallback } from 'react';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import Image from 'next/image';
 import { ChevronLeft, ChevronRight, X } from 'lucide-react';
 import { Project, ProjectImage } from '@/types';
+import { ReliableImage } from '@/components/shared/ReliableImage';
 
 interface SteelProjectGalleryProps {
   project: Project;
   onClose: () => void;
 }
 
+const GALLERY_TIMEOUT_MS = 15000;
+const LIGHTBOX_TIMEOUT_MS = 15000;
+
 export function SteelProjectGallery({ project, onClose }: SteelProjectGalleryProps) {
   const images = (project.images || []) as ProjectImage[];
   const [activeImageIndex, setActiveImageIndex] = useState(0);
   const [isLightboxOpen, setIsLightboxOpen] = useState(false);
-  const [loadedImages, setLoadedImages] = useState<Record<number, boolean>>({});
-  const [lightboxImageLoaded, setLightboxImageLoaded] = useState(false);
 
   const lightboxRef = useRef<HTMLDivElement>(null);
   const swipeStartRef = useRef<number | null>(null);
+
+  // Clamp index if project/images change.
+  useEffect(() => {
+    if (images.length === 0) {
+      setActiveImageIndex(0);
+      setIsLightboxOpen(false);
+      return;
+    }
+    setActiveImageIndex((prev) => Math.min(prev, images.length - 1));
+  }, [images.length]);
 
   const handleNext = useCallback(() => {
     if (images.length === 0) return;
@@ -32,20 +43,15 @@ export function SteelProjectGallery({ project, onClose }: SteelProjectGalleryPro
   }, [images.length]);
 
   const openLightbox = (index: number) => {
+    if (index < 0 || index >= images.length) return;
     setActiveImageIndex(index);
     setIsLightboxOpen(true);
   };
 
-  const closeLightbox = () => {
+  const closeLightbox = useCallback(() => {
     setIsLightboxOpen(false);
-  };
+  }, []);
 
-  // Sync lightbox image loading state
-  useEffect(() => {
-    setLightboxImageLoaded(false);
-  }, [activeImageIndex]);
-
-  // Keyboard navigation & ESC close
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       if (!isLightboxOpen) {
@@ -65,9 +71,8 @@ export function SteelProjectGallery({ project, onClose }: SteelProjectGalleryPro
     };
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [isLightboxOpen, activeImageIndex, images.length, onClose, handleNext, handlePrev]);
+  }, [isLightboxOpen, images.length, onClose, handleNext, handlePrev, closeLightbox]);
 
-  // Lightbox Focus Trapping & Close button focus
   useEffect(() => {
     if (!isLightboxOpen) return;
 
@@ -96,8 +101,7 @@ export function SteelProjectGallery({ project, onClose }: SteelProjectGalleryPro
     };
 
     window.addEventListener('keydown', handleFocusTrap);
-    
-    // Focus the Close button
+
     const closeBtn = lightboxRef.current?.querySelector(
       '[aria-label="Close Lightbox"]'
     ) as HTMLElement;
@@ -106,9 +110,6 @@ export function SteelProjectGallery({ project, onClose }: SteelProjectGalleryPro
     return () => window.removeEventListener('keydown', handleFocusTrap);
   }, [isLightboxOpen]);
 
-
-
-  // Swipe Gestures
   const handleTouchStart = (e: React.TouchEvent) => {
     swipeStartRef.current = e.touches[0].clientX;
   };
@@ -129,9 +130,10 @@ export function SteelProjectGallery({ project, onClose }: SteelProjectGalleryPro
 
   if (images.length === 0) return null;
 
+  const activeImage = images[Math.min(activeImageIndex, images.length - 1)];
+
   return (
     <div className="w-full max-h-[90vh] md:max-h-[85vh] overflow-y-auto bg-brand-primary text-white p-6 md:p-10 scrollbar-thin scrollbar-thumb-white/10">
-      {/* Header with Close Button */}
       <div className="flex items-center justify-between mb-8 pb-4 border-b border-white/10">
         <h2 className="font-playfair text-3xl md:text-4xl text-white font-medium leading-tight">
           {project.title}
@@ -145,39 +147,43 @@ export function SteelProjectGallery({ project, onClose }: SteelProjectGalleryPro
         </button>
       </div>
 
-      {/* Premium Image Gallery Grid */}
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
         {images.map((img, idx) => (
           <div
-            key={idx}
-            className="group relative aspect-square rounded-xl overflow-hidden shadow-md cursor-pointer bg-black/20 border border-white/5"
+            key={`${img.src}-${idx}`}
+            role="button"
+            tabIndex={0}
+            className="group relative aspect-square rounded-xl overflow-hidden shadow-md cursor-pointer bg-black/20 border border-white/5 text-left"
             onClick={() => openLightbox(idx)}
+            onKeyDown={(e) => {
+              if (e.key !== 'Enter' && e.key !== ' ') return;
+              // Ignore key events originating from nested interactive controls (e.g. Retry button).
+              const target = e.target as HTMLElement | null;
+              if (target && target !== e.currentTarget) {
+                const interactive = target.closest('button, a, input, select, textarea, [role="button"]');
+                if (interactive && interactive !== e.currentTarget) return;
+              }
+              e.preventDefault();
+              openLightbox(idx);
+            }}
+            aria-label={`Open image ${idx + 1} for ${project.title}`}
           >
-            {/* Elegant Skeleton Shimmer Loader */}
-            {!loadedImages[idx] && (
-              <div className="absolute inset-0 bg-white/5 animate-pulse flex items-center justify-center z-[2]">
-                <div className="w-8 h-8 rounded-full border-t-2 border-brand-secondary animate-spin"></div>
-              </div>
-            )}
-
-            <Image
+            <ReliableImage
               src={img.src}
               alt={img.alt || `${project.title} Image ${idx + 1}`}
               fill
               sizes="(max-width: 640px) 100vw, (max-width: 768px) 50vw, (max-width: 1024px) 33vw, 25vw"
-              className={`object-cover transition-all duration-500 ease-out group-hover:scale-[1.03] ${
-                loadedImages[idx] ? 'opacity-100' : 'opacity-0'
-              }`}
-              onLoadingComplete={() => setLoadedImages((prev) => ({ ...prev, [idx]: true }))}
-              loading="lazy"
+              className="object-cover transition-all duration-500 ease-out group-hover:scale-[1.03]"
+              priority={idx === 0}
+              loading={idx === 0 ? 'eager' : 'lazy'}
+              timeoutMs={GALLERY_TIMEOUT_MS}
             />
           </div>
         ))}
       </div>
 
-      {/* FULLSCREEN LIGHTBOX MODE OVERLAY */}
       <AnimatePresence>
-        {isLightboxOpen && (
+        {isLightboxOpen && activeImage && (
           <motion.div
             ref={lightboxRef}
             initial={{ opacity: 0 }}
@@ -188,7 +194,6 @@ export function SteelProjectGallery({ project, onClose }: SteelProjectGalleryPro
             onTouchStart={handleTouchStart}
             onTouchEnd={handleTouchEnd}
           >
-            {/* Close Button */}
             <button
               aria-label="Close Lightbox"
               onClick={(e) => {
@@ -200,7 +205,6 @@ export function SteelProjectGallery({ project, onClose }: SteelProjectGalleryPro
               <X size={24} />
             </button>
 
-            {/* Prev Button */}
             <button
               aria-label="Previous Image"
               onClick={(e) => {
@@ -212,7 +216,6 @@ export function SteelProjectGallery({ project, onClose }: SteelProjectGalleryPro
               <ChevronLeft size={24} />
             </button>
 
-            {/* Next Button */}
             <button
               aria-label="Next Image"
               onClick={(e) => {
@@ -224,27 +227,21 @@ export function SteelProjectGallery({ project, onClose }: SteelProjectGalleryPro
               <ChevronRight size={24} />
             </button>
 
-            {/* Centered Large Image */}
             <div
               className="relative w-full h-[80vh] max-w-5xl px-4"
               onClick={(e) => e.stopPropagation()}
             >
-              {!lightboxImageLoaded && (
-                <div className="absolute inset-0 flex items-center justify-center z-[2]">
-                  <div className="w-12 h-12 rounded-full border-t-2 border-brand-secondary animate-spin"></div>
-                </div>
-              )}
-              <Image
-                src={images[activeImageIndex].src}
-                alt={images[activeImageIndex].alt || `${project.title} Full Image`}
+              <ReliableImage
+                key={activeImage.src}
+                src={activeImage.src}
+                alt={activeImage.alt || `${project.title} Full Image`}
                 fill
-                quality={95}
                 priority
                 sizes="100vw"
-                className={`object-contain transition-opacity duration-300 ${
-                  lightboxImageLoaded ? 'opacity-100' : 'opacity-0'
-                }`}
-                onLoadingComplete={() => setLightboxImageLoaded(true)}
+                className="object-contain"
+                loading="eager"
+                timeoutMs={LIGHTBOX_TIMEOUT_MS}
+                prefer="fullscreen"
               />
             </div>
           </motion.div>

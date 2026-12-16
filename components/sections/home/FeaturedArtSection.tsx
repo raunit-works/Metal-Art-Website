@@ -1,10 +1,10 @@
-'use client';
+﻿'use client';
 
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import Link from 'next/link';
-import Image from 'next/image';
-import { ArrowRight, X, ZoomIn } from 'lucide-react';
+import { getOptimizedImage, getVariantUrl } from '@/lib/image-manifest/loader';
+import { ArrowRight, X } from 'lucide-react';
 import { SectionReveal } from '@/components/shared/SectionReveal';
 import { artworks } from '@/lib/data';
 
@@ -131,15 +131,18 @@ export function FeaturedArtSection() {
                 className="break-inside-avoid relative overflow-hidden rounded-[16px] border border-[#DAD2BC] bg-white shadow-[0_10px_30px_rgba(13,19,33,0.06)] hover:shadow-[0_15px_40px_rgba(13,19,33,0.12)] transition-all duration-300 cursor-pointer"
                 onClick={() => setSelectedArtwork(artwork.id)}
               >
-                <Image
-                  src={artwork.image}
-                  alt={artwork.title}
-                  width={600}
-                  height={600}
+                {(() => { const o=getOptimizedImage(artwork.image); const src=(o?.thumb?getVariantUrl(o.thumb):undefined)||artwork.image; const srcSet=o?.variants?.map(v=>`${getVariantUrl(v)} ${v.width}w`).join(', '); return (
+                <img
+                  src={src}
+                  srcSet={srcSet}
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                  alt={artwork.title}
+                  width={o?.original_width||600}
+                  height={o?.original_height||600}
                   className="w-full h-auto object-cover"
                   loading="lazy"
-                />
+                  decoding="async"
+                /> ); })()}
               </motion.div>
             </SectionReveal>
           ))}
@@ -174,22 +177,15 @@ export function FeaturedArtSection() {
               onClick={(e) => e.stopPropagation()}
             >
               <div className="relative overflow-hidden">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
+                {(() => { const o=getOptimizedImage(selectedArt.image); const src=(o?.fullscreen?getVariantUrl(o.fullscreen):undefined)||selectedArt.image; const srcSet=o?.variants?.map(v=>`${getVariantUrl(v)} ${v.width}w`).join(', '); return (
                 <img
-                  src={selectedArt.image}
+                  src={src}
+                  srcSet={srcSet}
+                  sizes="90vw"
                   alt={selectedArt.title}
                   className="max-w-[90vw] max-h-[80vh] object-contain rounded-lg shadow-2xl border border-white/10"
-                />
-                {/* Branded Watermark overlay */}
-                <div className="absolute bottom-4 right-4 w-[12%] min-w-[70px] max-w-[150px] aspect-[1402/567] z-10 pointer-events-none select-none opacity-15">
-                  <Image
-                    src="/images/watermark.webp"
-                    alt="Aakriti Atelier Watermark"
-                    width={140}
-                    height={57}
-                    className="w-full h-full object-contain"
-                  />
-                </div>
+                  decoding="async"
+                /> ); })()}
               </div>
             </motion.div>
           </motion.div>

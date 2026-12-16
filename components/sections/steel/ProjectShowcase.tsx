@@ -3,7 +3,7 @@
 import { useState, useEffect } from 'react';
 import { useSearchParams } from 'next/navigation';
 import { motion, AnimatePresence } from 'framer-motion';
-import Image from 'next/image';
+import { getOptimizedImage, getVariantUrl } from '@/lib/image-manifest/loader';
 import { X } from 'lucide-react';
 import { SectionReveal } from '@/components/shared/SectionReveal';
 import { steelProjects, SteelProject } from '@/lib/data';
@@ -59,14 +59,9 @@ export function ProjectShowcase({ initialSteelProjects }: ProjectShowcaseProps) 
               >
                 {/* Image Container with Rounded Corners and Soft Shadow */}
                 <div className="relative overflow-hidden rounded-xl mb-3 aspect-square bg-brand-primary border border-black/5 shadow-sm">
-                  <Image
-                    src={project.images[0].src}
-                    alt={project.images[0].alt || project.title}
-                    fill
-                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, (max-width: 1280px) 33vw, 25vw"
-                    className="object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03]"
-                    loading="lazy"
-                  />
+                  {(() => { const cover:any = project.images?.[0]; const src = cover?.thumbnailSrc || cover?.src || ''; const o=getOptimizedImage(src); const s=(o?.thumb?getVariantUrl(o.thumb):undefined)||src; const ss=o?.variants?.map((v:any)=>`${getVariantUrl(v)} ${v.width}w`).join(', '); return (
+                  <img src={s} srcSet={ss} alt={cover?.alt || project.title} sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, (max-width: 1280px) 33vw, 25vw" className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03]" loading="lazy" decoding="async" />
+                  ); })()}
                 </div>
                 <h3 className="font-playfair text-lg text-brand-text group-hover:text-brand-secondary transition-colors">
                   {project.title}

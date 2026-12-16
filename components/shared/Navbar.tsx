@@ -67,7 +67,7 @@ export function Navbar() {
             </Link> */}
             <Link href="/" className="flex items-center">
             <Image
-              src="/images/logo.png"
+              src="/images-optimized/logo__w240.webp"
               alt="Aakriti Atelier"
               width={220}
               height={80}

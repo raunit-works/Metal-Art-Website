@@ -55,12 +55,13 @@ export function ContactForm() {
 
             <form onSubmit={handleSubmit} className="space-y-6">
               <div>
-                <label className="block text-sm font-medium text-brand-text mb-2">
+                <label htmlFor="contact-name" className="block text-sm font-medium text-brand-text mb-2">
                   Full Name *
                 </label>
                 <div className="relative">
                   <User size={18} className="absolute left-4 top-1/2 -translate-y-1/2 text-brand-text/40" />
                   <input
+                    id="contact-name"
                     type="text"
                     name="name"
                     required
@@ -73,12 +74,13 @@ export function ContactForm() {
               </div>
 
               <div>
-                <label className="block text-sm font-medium text-brand-text mb-2">
+                <label htmlFor="contact-email" className="block text-sm font-medium text-brand-text mb-2">
                   Email *
                 </label>
                 <div className="relative">
                   <Mail size={18} className="absolute left-4 top-1/2 -translate-y-1/2 text-brand-text/40" />
                   <input
+                    id="contact-email"
                     type="email"
                     name="email"
                     required
@@ -91,12 +93,13 @@ export function ContactForm() {
               </div>
 
               <div>
-                <label className="block text-sm font-medium text-brand-text mb-2">
+                <label htmlFor="contact-phone" className="block text-sm font-medium text-brand-text mb-2">
                   Phone
                 </label>
                 <div className="relative">
                   <Phone size={18} className="absolute left-4 top-1/2 -translate-y-1/2 text-brand-text/40" />
                   <input
+                    id="contact-phone"
                     type="tel"
                     name="phone"
                     value={formData.phone}
@@ -108,12 +111,13 @@ export function ContactForm() {
               </div>
 
               <div>
-                <label className="block text-sm font-medium text-brand-text mb-2">
+                <label htmlFor="contact-subject" className="block text-sm font-medium text-brand-text mb-2">
                   Subject *
                 </label>
                 <div className="relative">
                   <Tag size={18} className="absolute left-4 top-1/2 -translate-y-1/2 text-brand-text/40" />
                   <select
+                    id="contact-subject"
                     name="subject"
                     required
                     value={formData.subject}
@@ -131,12 +135,13 @@ export function ContactForm() {
               </div>
 
               <div>
-                <label className="block text-sm font-medium text-brand-text mb-2">
+                <label htmlFor="contact-message" className="block text-sm font-medium text-brand-text mb-2">
                   Message *
                 </label>
                 <div className="relative">
                   <MessageSquare size={18} className="absolute left-4 top-4 text-brand-text/40" />
                   <textarea
+                    id="contact-message"
                     name="message"
                     required
                     rows={5}

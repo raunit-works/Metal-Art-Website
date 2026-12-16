@@ -66,10 +66,11 @@ export function CommissionForm() {
             <form onSubmit={handleSubmit} className="bg-[#FCFBF8] rounded-[16px] border border-[#E8E4DD] shadow-[0_10px_30px_rgba(13,19,33,0.05)] p-8 md:p-12 space-y-6">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div>
-                  <label className="block text-sm font-medium text-[#111111] mb-2">
+                  <label htmlFor="commission-name" className="block text-sm font-medium text-[#111111] mb-2">
                     Full Name *
                   </label>
                   <input
+                    id="commission-name"
                     type="text"
                     name="name"
                     required
@@ -80,10 +81,11 @@ export function CommissionForm() {
                   />
                 </div>
                 <div>
-                  <label className="block text-sm font-medium text-[#111111] mb-2">
+                  <label htmlFor="commission-email" className="block text-sm font-medium text-[#111111] mb-2">
                     Email *
                   </label>
                   <input
+                    id="commission-email"
                     type="email"
                     name="email"
                     required
@@ -97,10 +99,11 @@ export function CommissionForm() {
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div>
-                  <label className="block text-sm font-medium text-[#111111] mb-2">
+                  <label htmlFor="commission-phone" className="block text-sm font-medium text-[#111111] mb-2">
                     Phone
                   </label>
                   <input
+                    id="commission-phone"
                     type="tel"
                     name="phone"
                     value={formData.phone}
@@ -110,10 +113,11 @@ export function CommissionForm() {
                   />
                 </div>
                 <div>
-                  <label className="block text-sm font-medium text-[#111111] mb-2">
+                  <label htmlFor="commission-artType" className="block text-sm font-medium text-[#111111] mb-2">
                     Art Type *
                   </label>
                   <select
+                    id="commission-artType"
                     name="artType"
                     required
                     value={formData.artType}
@@ -133,10 +137,11 @@ export function CommissionForm() {
 
               <div className="grid grid-cols-1 gap-6">
                 <div>
-                  <label className="block text-sm font-medium text-[#111111] mb-2">
+                  <label htmlFor="commission-size" className="block text-sm font-medium text-[#111111] mb-2">
                     Preferred Size
                   </label>
                   <select
+                    id="commission-size"
                     name="size"
                     value={formData.size}
                     onChange={handleChange}
@@ -152,10 +157,11 @@ export function CommissionForm() {
               </div>
 
               <div>
-                <label className="block text-sm font-medium text-[#111111] mb-2">
+                <label htmlFor="commission-description" className="block text-sm font-medium text-[#111111] mb-2">
                   Vision & Description *
                 </label>
                 <textarea
+                  id="commission-description"
                   name="description"
                   required
                   rows={5}

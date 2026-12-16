@@ -1,0 +1,1630 @@
+{
+  "count": 203,
+  "total_bytes": 132330061,
+  "items": [
+    {
+      "path": "public/images/arts/certificate/art-certificate.jpeg",
+      "bytes": 463207,
+      "sha256": "7377a47102380cd863e8d2610ab351ceb64c043cbef09d33f6cc82649460f704",
+      "width": 1600,
+      "height": 995,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/certificate/student-drawing-practice.jpeg",
+      "bytes": 91485,
+      "sha256": "fa618415bad70df2c6f15157d3cc71e7cb3b08a320799139cfb08c939f37a55f",
+      "width": 1007,
+      "height": 1040,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/certificate/student-receiving-certificate.jpeg",
+      "bytes": 89868,
+      "sha256": "9236b07c12c37c2fe93a0cbbd3be534d070d2df1ab3c289ec35ed86853a04997",
+      "width": 1031,
+      "height": 1280,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/certificate/student-with-artwork.jpeg",
+      "bytes": 134463,
+      "sha256": "c24c92ef85f7ddf98983af501b909607ff0ec7ca77fbca2b9eb7aa0c915a29fb",
+      "width": 720,
+      "height": 1280,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/digital/010.jpg",
+      "bytes": 1337668,
+      "sha256": "6fd4697d495217d699844cdf9b7382852edc79795b9edb16e822ec26e1297dc8",
+      "width": 2520,
+      "height": 1800,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/digital/dsdsd.jpg",
+      "bytes": 395007,
+      "sha256": "79448fdb7a6a2c15fd917d970cc1289e960a786674154ee07bb7f638b1d186df",
+      "width": 1039,
+      "height": 728,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/digital/elvis.png",
+      "bytes": 975885,
+      "sha256": "6f1f7fb0ee884d9f07c67de3d7a3ccc04f21ad6a2d97ef48b9bcc954f00d8656",
+      "width": 647,
+      "height": 891,
+      "mode": "RGBA"
+    },
+    {
+      "path": "public/images/arts/digital/Elvis1.png",
+      "bytes": 721908,
+      "sha256": "68f8bc0d9d049085ef3cc7f119ade6d710de2497fe69b9c178034cc2d9e3ee3c",
+      "width": 573,
+      "height": 814,
+      "mode": "RGBA"
+    },
+    {
+      "path": "public/images/arts/digital/isometric.png",
+      "bytes": 299814,
+      "sha256": "281ffa81d9a08fe6115472808cf6d30e3b28fc17d6e060f29596cab09e0d1705",
+      "width": 1241,
+      "height": 905,
+      "mode": "RGBA"
+    },
+    {
+      "path": "public/images/arts/digital/jbj.jpg",
+      "bytes": 142169,
+      "sha256": "bb01522178baff382d3eba925fa4bd36aae6cca3b9e4fddb5775ac1f04de8980",
+      "width": 717,
+      "height": 752,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/digital/Radha Krishna.png",
+      "bytes": 2419968,
+      "sha256": "5e5ee6155b51b27ccfac06f340a84528418bc41896395e9fb5083dad3e60912f",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/logos/000000.jpg",
+      "bytes": 76048,
+      "sha256": "b1f5296912a5ed6b19758036eebf80bc4bc0fa986642dbc72cc3084dc52d00ca",
+      "width": 964,
+      "height": 1033,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/logos/aqua11.jpg",
+      "bytes": 82127,
+      "sha256": "cdccfefeedd5eb7b56c81f088181b5015de0378aa44ef85e7ce8c3d1d1bfecf4",
+      "width": 1008,
+      "height": 1012,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/logos/dhyas (2).jpg",
+      "bytes": 347172,
+      "sha256": "f765c60510e698adf5c7b6b1ca1ab4df0bbd8d4f7235e17f6d2a5ac863c01606",
+      "width": 1163,
+      "height": 824,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/logos/drawing.png",
+      "bytes": 166245,
+      "sha256": "9e02acdd70082a21f610ec2186d23a0e60f38fc844afa3d75a2faa7a6802b30e",
+      "width": 1954,
+      "height": 2230,
+      "mode": "RGBA"
+    },
+    {
+      "path": "public/images/arts/logos/rashmi.jpg",
+      "bytes": 705046,
+      "sha256": "c30209758aecf08c2b50be9133115e0ad32cf5befa54d288b13341f519a3342f",
+      "width": 2850,
+      "height": 2265,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/logos/Screenshot 2026-07-03 225620.png",
+      "bytes": 26335,
+      "sha256": "03c6a589165f9507d7f6f1f1df3d1c50f18252f4b8eeb5578150242b529151cd",
+      "width": 932,
+      "height": 884,
+      "mode": "RGBA"
+    },
+    {
+      "path": "public/images/arts/logos/Screenshot 2026-07-03 225813.png",
+      "bytes": 135683,
+      "sha256": "ed3a3f5257f765ee5d28050b4d6ea3aee6b57997cf84f13589b83006737d6d37",
+      "width": 926,
+      "height": 883,
+      "mode": "RGBA"
+    },
+    {
+      "path": "public/images/arts/logos/Screenshot 2026-07-03 225919.png",
+      "bytes": 48189,
+      "sha256": "83252e7fec0b9060d6a31d8f4be869823fdeff94f9cc8797bec90569def613db",
+      "width": 699,
+      "height": 691,
+      "mode": "RGBA"
+    },
+    {
+      "path": "public/images/arts/logos/Screenshot 2026-07-03 225931.png",
+      "bytes": 58438,
+      "sha256": "00af127f6d17d005845e405821000b65437bcb2e5060af93133853844c305167",
+      "width": 907,
+      "height": 721,
+      "mode": "RGBA"
+    },
+    {
+      "path": "public/images/arts/logos/Screenshot 2026-07-03 230301.png",
+      "bytes": 46779,
+      "sha256": "6d1e2b4f1079fde42d7ed54c4a32cbd7f49465606b58c1acb80e038a61772b4f",
+      "width": 778,
+      "height": 730,
+      "mode": "RGBA"
+    },
+    {
+      "path": "public/images/arts/logos/Screenshot 2026-07-03 230329.png",
+      "bytes": 43002,
+      "sha256": "d0f93ef011b82c7a6b58fbaad8504a7b33846fb4b7262742e52821e5447e6146",
+      "width": 1338,
+      "height": 514,
+      "mode": "RGBA"
+    },
+    {
+      "path": "public/images/arts/logos/Screenshot 2026-07-03 231026.png",
+      "bytes": 30115,
+      "sha256": "7476acf4c2157a243166f6fa896ba83c8fa8c1092be75b54e4ea239153f9837c",
+      "width": 792,
+      "height": 799,
+      "mode": "RGBA"
+    },
+    {
+      "path": "public/images/arts/logos/Screenshot 2026-07-03 231106.png",
+      "bytes": 36929,
+      "sha256": "5912697797aa73f12466b97142ea4aa712c806ee17c9bd5ebfc037c14e08c785",
+      "width": 700,
+      "height": 697,
+      "mode": "RGBA"
+    },
+    {
+      "path": "public/images/arts/logos/Screenshot 2026-07-04 230213.png",
+      "bytes": 622631,
+      "sha256": "8c212c18e7468ebf8a3bb4fa1aff1fcd6fa022fd9180c67352135aa90bc47ed1",
+      "width": 873,
+      "height": 889,
+      "mode": "RGBA"
+    },
+    {
+      "path": "public/images/arts/logos/sweta-graphics.png",
+      "bytes": 39115,
+      "sha256": "4af9bd9f1c113f72251cf1453f841c890463d0eb6358d3ebe32aba867f23618b",
+      "width": 614,
+      "height": 798,
+      "mode": "RGBA"
+    },
+    {
+      "path": "public/images/arts/logos/ventuslogo.jpg",
+      "bytes": 7516418,
+      "sha256": "3c8f5cc5fc9a478eacdffaec0c506a4aa8490f2591db56ac97705f9b91510d58",
+      "width": 6913,
+      "height": 5516,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/miscellaneous/000044.png",
+      "bytes": 1945172,
+      "sha256": "b060a726a69c123c8374bb9ca11810e1b3b7d05b091dae6d64f942973e21bda6",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/miscellaneous/00017.JPG",
+      "bytes": 329416,
+      "sha256": "286cfd389ad6849f998378f256ad89f72852dca3b1b4d1879053391723973f31",
+      "width": 951,
+      "height": 1280,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/miscellaneous/00019.jpeg",
+      "bytes": 152981,
+      "sha256": "84f8f39ebd03056650138231b9869897eace33745b8baa8ddf4e1f4a040b67aa",
+      "width": 960,
+      "height": 1280,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/miscellaneous/00024.jpeg",
+      "bytes": 132905,
+      "sha256": "8fa54a1bd95c71a474d3cead29702b1d2bb5970349e14d24b88932279bb856d9",
+      "width": 1280,
+      "height": 734,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/miscellaneous/00026.jpeg",
+      "bytes": 89843,
+      "sha256": "52117b4fcfc716e001a8225ab94024fcfd9d7decc3b678dc639d6029c9522ef0",
+      "width": 1600,
+      "height": 1200,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/miscellaneous/00027.jpeg",
+      "bytes": 165608,
+      "sha256": "66b3ac168a4b3f78777393e6db141559b5b3d62555b5aa7b75c1e6733c297c49",
+      "width": 1280,
+      "height": 850,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/miscellaneous/00029.jpeg",
+      "bytes": 104441,
+      "sha256": "67a74ff7eae8b53c91cdfb752a65c97dd7fb7d850ac6cd1f72111319aad8b137",
+      "width": 900,
+      "height": 649,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/miscellaneous/00030.jpg",
+      "bytes": 375826,
+      "sha256": "3991c1f591a4046cd01d5a3a5b6428a4c362c63d67532927c8224a68f282f0c4",
+      "width": 3823,
+      "height": 2489,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/miscellaneous/00031.jpg",
+      "bytes": 72748,
+      "sha256": "00f693dc69c17cb4570174a2fc8632eb2444a1399e9ce491573de1548293a7f3",
+      "width": 1280,
+      "height": 960,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/miscellaneous/circuit.png",
+      "bytes": 1862476,
+      "sha256": "6e416b8e49f85bf1216be04682487bafb71d8061d71d1a11519386f6cf27d5a6",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/miscellaneous/image_c47ce748.png",
+      "bytes": 2381242,
+      "sha256": "efb189e5ce4a89b3ed6b6a65b50c145266874ff17a6bc74f6e1a7eb0b05f6d42",
+      "width": 1184,
+      "height": 912,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/miscellaneous/IMG_3846.jpg",
+      "bytes": 2420976,
+      "sha256": "90440a9758c93fc1b4b7b0d7c534281d6b73c36a68d9e612e1f2edd334cdf574",
+      "width": 3024,
+      "height": 4032,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/miscellaneous/IMG_3872.jpg",
+      "bytes": 3956896,
+      "sha256": "f676f559ee12357baa7ecf2df11bfe63049b9f0b3044af518f717d7b8f41a667",
+      "width": 3024,
+      "height": 4032,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/miscellaneous/IMG_3873.jpg",
+      "bytes": 3830486,
+      "sha256": "de2e06c9e261244e3abeaf12b489808e309a7fde2896eb5861db4d4b82398798",
+      "width": 3024,
+      "height": 4032,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/miscellaneous/IMG_3874.jpg",
+      "bytes": 3297510,
+      "sha256": "664d961adfbe63cddb57164beb78c5c4af993d775f1cdfbe27592a3f08616fec",
+      "width": 3024,
+      "height": 4032,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/miscellaneous/IMG_3875.jpg",
+      "bytes": 3696879,
+      "sha256": "c7d27b6c380adbfbce224c52db3de20888608206806014ade843b74d68bfda40",
+      "width": 3024,
+      "height": 4032,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/miscellaneous/IMG_3876.jpg",
+      "bytes": 3859803,
+      "sha256": "f5a64a57f1767ff42a7e50c7a3f862d4a1b106226830b2cc698a3689e0a2469c",
+      "width": 3024,
+      "height": 4032,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/miscellaneous/manorama.JPG",
+      "bytes": 1088398,
+      "sha256": "d42c3dd919ac974b9a3e8bfdc2f696986525c58e187d0e5c63bd72a9e99e4f83",
+      "width": 2991,
+      "height": 1952,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/miscellaneous/Radha Krishna.JPG",
+      "bytes": 1705073,
+      "sha256": "4ee35ab0afdc967603948dad26414221c36db6ac78e565f53eefb970e4b34866",
+      "width": 3060,
+      "height": 2010,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/miscellaneous/untitled_by_mnorma_d3gqkmz.jpg",
+      "bytes": 1016051,
+      "sha256": "dc26a4e8f5f3a8bbb8fd3a49a89316102cd6579f49b3182b86e13c3990d24eda",
+      "width": 1764,
+      "height": 2679,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/old-master-copy/__by_mnorma_d4k2sns.JPG",
+      "bytes": 918257,
+      "sha256": "2bd25cfe47b2db76a02303acc511bbb2a1524e715592e61616949c5de33652e9",
+      "width": 1927,
+      "height": 2532,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/old-master-copy/green2.jpg",
+      "bytes": 438184,
+      "sha256": "7ae25efd2320357be39ca5017368572a4bf25aa871ba7ed26342047b38eb5c6c",
+      "width": 900,
+      "height": 663,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/old-master-copy/landscapes_by_mnorma.jpg",
+      "bytes": 92273,
+      "sha256": "1b64057e5e4f6c41d109147a45d3f01e32b6aaea9638abcfc51e729240070b6e",
+      "width": 900,
+      "height": 646,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/old-master-copy/landscapes_by_mnorma_d3gpwbi.jpg",
+      "bytes": 1657992,
+      "sha256": "8c55619e97190363784f6c2a2ce623539cf0a85b34008913cf910eecc36ba0e1",
+      "width": 2400,
+      "height": 1768,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/portraits/000039.png",
+      "bytes": 2004787,
+      "sha256": "10da8851a2ea937ef0c7dba21f2c5881d1ae479835486e197cca90d8139bb96b",
+      "width": 1024,
+      "height": 1394,
+      "mode": "RGBA"
+    },
+    {
+      "path": "public/images/arts/portraits/00010.png",
+      "bytes": 352897,
+      "sha256": "e563ddc03164c2a775c377539a0a6a1bc756ff2d88c42bba6ef9cd041b061d53",
+      "width": 897,
+      "height": 661,
+      "mode": "RGBA"
+    },
+    {
+      "path": "public/images/arts/portraits/00012.png",
+      "bytes": 480992,
+      "sha256": "efefc2e4c8c44510be7697d7f029edaa50bd6c68ceab7522d3c181cf9de8497b",
+      "width": 660,
+      "height": 865,
+      "mode": "RGBA"
+    },
+    {
+      "path": "public/images/arts/portraits/00013.png",
+      "bytes": 394764,
+      "sha256": "d0411eeb0143f474a87b9415ffc50640da8c64452e0c973735dfecdfc0c00628",
+      "width": 651,
+      "height": 899,
+      "mode": "RGBA"
+    },
+    {
+      "path": "public/images/arts/portraits/00021.jpeg",
+      "bytes": 216406,
+      "sha256": "5ff26057513d3a26cf286ba04d2b8e2169c2fd8466e3920d909ab81d6e62fa51",
+      "width": 1269,
+      "height": 1464,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/portraits/00031.png",
+      "bytes": 2856387,
+      "sha256": "c0162c0617dab56c192df484742a5ad19fed03eb25b24df326b335d47d06f91e",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/portraits/000320.jpeg",
+      "bytes": 78854,
+      "sha256": "a07f8407d68444e254027d0d62bad30eb75c62cae2f2fab9d378516410ef4ba1",
+      "width": 897,
+      "height": 1280,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/portraits/00033.png",
+      "bytes": 3102655,
+      "sha256": "0135a41b98a9a834f89c8f44ba4e837edf603059f4756c20b8e8aaf6a06da30a",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/portraits/00036.png",
+      "bytes": 1625887,
+      "sha256": "3e7ad04a170abd7bfb9657f626d7e44f485132d6ca4dbbb775c669c8465fd7af",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/portraits/00038(1).png",
+      "bytes": 2265140,
+      "sha256": "f0bcdef2e6c6b4257a5dd64e23ec49ed112b29c9aa9f74894fc6b4520da34441",
+      "width": 1024,
+      "height": 1376,
+      "mode": "RGBA"
+    },
+    {
+      "path": "public/images/arts/portraits/00038.png",
+      "bytes": 1693725,
+      "sha256": "1f278ea0774d29e54db0ee6d14717ff557839ab330888efbb98c6089abc21f70",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/portraits/00041.png",
+      "bytes": 2799734,
+      "sha256": "487f604a332e093c3aa8a9cbd2ff8173c1021f0617057081b085a9745714703f",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/portraits/0005.jpg",
+      "bytes": 114095,
+      "sha256": "9142b4c36a30a4aa2b961c086423c863bcafbaf0b87b7a88cc810c8e42565da7",
+      "width": 1200,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/portraits/0037.png",
+      "bytes": 2219494,
+      "sha256": "3b317f51b73659d872c63d8c9c0d64f386dbeff1428a018c35c71a9b3df92347",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/portraits/1506915_653705644691654_1990609488_n.jpg",
+      "bytes": 93101,
+      "sha256": "7bfb2c3c2c7454c39f72ad6d558164139e8f0c680ed431268635d299a1c7742e",
+      "width": 734,
+      "height": 960,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/portraits/chester_by_mnorma_d.jpg",
+      "bytes": 236739,
+      "sha256": "c77f6255e0d43365a3ad06038933f06bffdaee17a023cfd1d2623c68a92590c4",
+      "width": 800,
+      "height": 1169,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/portraits/dddDSCF3498.JPG",
+      "bytes": 1904343,
+      "sha256": "a9ae9c73a450c343c5af9d02540a45cbffdf18d0cb5e54966f8a1e9af47a7286",
+      "width": 1866,
+      "height": 2158,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/portraits/halle0berry copy.jpg",
+      "bytes": 431189,
+      "sha256": "747a4a13e07184bbbbafad99c8f48f6580fb6adec34331de5fac16d81b593fbb",
+      "width": 645,
+      "height": 660,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/portraits/IMG_20160119_180552043.JPG",
+      "bytes": 214501,
+      "sha256": "0c684f20757eb50583d005c49ac5874b8b87b14e596014482ec1dd7f9d9c938e",
+      "width": 1192,
+      "height": 1587,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/portraits/IMG_20160727_221512999.JPG",
+      "bytes": 396696,
+      "sha256": "bd26fd3cb304a53618b72e780446216d281ca398606245ca8e66d10b099cecd3",
+      "width": 1738,
+      "height": 2372,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/portraits/IMG_20160729_175742490.JPG",
+      "bytes": 890425,
+      "sha256": "bf13330eac3faff0e783aafcb5dfbe7e8de197113bf881253d9a2d2c6035973b",
+      "width": 3033,
+      "height": 2118,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/portraits/IMG_20171119_134420752.JPG",
+      "bytes": 883682,
+      "sha256": "8d0eb5251d14a7bdb053676f3a0afb3a470056cff046d6855c5970ea97619948",
+      "width": 2142,
+      "height": 2336,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/portraits/IMG_20171124_195859209.JPG",
+      "bytes": 991407,
+      "sha256": "c61d4a1a0c87153b1c8c85a04c4f35343dc55ad424b8b26e29df9ef4c630423c",
+      "width": 3037,
+      "height": 2111,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/portraits/IMG_20221105_205940_227.jpg",
+      "bytes": 1313947,
+      "sha256": "df114e041dc75c823a5e7eb7ac4fa1d9c1c959efd886e9789409d71d7536128d",
+      "width": 3391,
+      "height": 2434,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/portraits/jbj.jpg",
+      "bytes": 142169,
+      "sha256": "bb01522178baff382d3eba925fa4bd36aae6cca3b9e4fddb5775ac1f04de8980",
+      "width": 717,
+      "height": 752,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/portraits/mike_shinoda.jpg",
+      "bytes": 2602223,
+      "sha256": "d38c0da6aa90f20a4af58e9f854dc90620f2ea62ac4963b82e2be07fb4d39554",
+      "width": 1571,
+      "height": 2112,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/portraits/severus_snape.jpg",
+      "bytes": 306043,
+      "sha256": "82e18517dd644dadc54a0d920ea7df8ead8bdc12f9767da2e3ddf8d2a2ffe64c",
+      "width": 900,
+      "height": 1293,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/portraits/shinoda_11_.jpg",
+      "bytes": 73715,
+      "sha256": "cacf42d6573b95aafa6bb93fdef03e85a885ed094b9bec19a6d0a9558f5d9646",
+      "width": 900,
+      "height": 728,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/portraits/the_good_by_mnorma_d47yv4r.jpg",
+      "bytes": 517555,
+      "sha256": "0dfb930ba096e98d01fdefe001eb008623d7d9b16fd3e2392d6d0d343216778f",
+      "width": 1893,
+      "height": 971,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/student-works/0011.jpg",
+      "bytes": 1267765,
+      "sha256": "eb72aca124859b50f68db9e50946e71837c3986ece5881ea7735723e0d68d8c4",
+      "width": 1006,
+      "height": 1490,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/student-works/0012.jpg",
+      "bytes": 1088300,
+      "sha256": "bec1e9d122dffec4beff484e462c33f0c139924eb7668f6865e95e384af6a1b7",
+      "width": 1194,
+      "height": 1349,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/student-works/0013.jpg",
+      "bytes": 863696,
+      "sha256": "37fb1d9f6273853c4f771aaa52fca199bad5b3f964fadfc972c4a1c748e2fcb0",
+      "width": 1038,
+      "height": 1075,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/student-works/0014.jpg",
+      "bytes": 681801,
+      "sha256": "a062184dc25b9959ab8f065810f01c244079bf319dd8a2265864586c1f1da5a4",
+      "width": 1311,
+      "height": 858,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/student-works/0015.jpg",
+      "bytes": 586407,
+      "sha256": "74af1e6dc59b2e99dff7ba561befb4dcedc8f99e0cb5a50049850e0141395d41",
+      "width": 1264,
+      "height": 985,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/student-works/0016.jpg",
+      "bytes": 751146,
+      "sha256": "78c8a117d07d455a2b28288a54f3d89845e482742b1aac94ef8da20997687768",
+      "width": 736,
+      "height": 1293,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/student-works/0017.jpg",
+      "bytes": 695284,
+      "sha256": "898b1ceb0d18f4e4a2eab89bdeba154da7288d8a4e76b361e1b6049a4bac5995",
+      "width": 1165,
+      "height": 1240,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/student-works/stu-work.jpeg",
+      "bytes": 113181,
+      "sha256": "869d870a67e2098d209aa138799268ec27b79e32e68984fa496322a595674df8",
+      "width": 1196,
+      "height": 1485,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/student-works/WhatsApp Image 2025-06-18 at 17.23.57_8684abb8.jpg",
+      "bytes": 1277322,
+      "sha256": "a4acfc4f940f37e52da41fccf6fd23327c6ae7f17c76f767636598eeb79e51e5",
+      "width": 2581,
+      "height": 3535,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/student-works/WhatsApp Image 2025-06-18 at 17.23.57_b9dbac2c.jpg",
+      "bytes": 659062,
+      "sha256": "ff5fa9cb7befc988dc06d8325ca55a445d948ca1c0369908477c5f1d0c948507",
+      "width": 3000,
+      "height": 4000,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/student-works/WhatsApp Image 2025-06-18 at 17.23.58_5ce6fabd.jpg",
+      "bytes": 751444,
+      "sha256": "8a82cad5ec017db0d7dbd290b0e8db0649fccda1b661b0a4021de913fac1eebf",
+      "width": 3395,
+      "height": 2483,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/student-works/WhatsApp Image 2025-06-18 at 17.23.58_f97c665d.jpg",
+      "bytes": 1915380,
+      "sha256": "4324055a436f93a2e682a5da77bfe21f89690c8149a1aeda436597e41dd2e60d",
+      "width": 3555,
+      "height": 2595,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/wall-arts/001.jpeg",
+      "bytes": 86073,
+      "sha256": "acfc64741e21658dbc406982a2c135cd39a58c25512ca2aade9e91bd4f3d50bc",
+      "width": 1280,
+      "height": 636,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/wall-arts/002.jpeg",
+      "bytes": 87700,
+      "sha256": "e8545faa985f312e1eab75c07d9aa5c944c26baf4854661330479c1050726c00",
+      "width": 1280,
+      "height": 903,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/wall-arts/003.jpeg",
+      "bytes": 96081,
+      "sha256": "d98ce62f0803eed9e4ae8e6d7bdc021547d4ab50331b17cc29193f811ab3b5e5",
+      "width": 1024,
+      "height": 1280,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/arts/wall-arts/004.jpeg",
+      "bytes": 138782,
+      "sha256": "3380bd6f20247abba3c512b09b99148efd133ee6da1e333fd2bd7a95a8e17087",
+      "width": 1280,
+      "height": 995,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/others-project-images/ballroom-entrance-door-frame.jpg",
+      "bytes": 284010,
+      "sha256": "53320e9578b991aaa1345c15d76b24220c4ca0b33248256d8079d9384245e31a",
+      "width": 1600,
+      "height": 1200,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/others-project-images/bronze-column-joint-detail.jpg",
+      "bytes": 132619,
+      "sha256": "f4922b00b68c1d84a88596ca10ae09fae11f6beea8719698005e936e5503afed",
+      "width": 1200,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/others-project-images/brushed-brass-door-inlay.jpg",
+      "bytes": 172962,
+      "sha256": "ebe233bc9bce8f5cbbb8408376aa672ace2825d24501e54b7c835d9e98e27a6a",
+      "width": 739,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/others-project-images/brushed-bronze-skirting.jpg",
+      "bytes": 165345,
+      "sha256": "3f1915dd7c21f20b250bb38a1f745c3a3c3d85e8797127c60779053cbc57c909",
+      "width": 1600,
+      "height": 1200,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/others-project-images/brushed-steel-skirting-joint.jpg",
+      "bytes": 71432,
+      "sha256": "34f99e7e790b92cbc52a6cd64dbf2391bf913115bff6c7f1fbe60bf36ffa1877",
+      "width": 720,
+      "height": 1028,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/others-project-images/checkout-counter-trim.jpg",
+      "bytes": 92330,
+      "sha256": "69742ed2c5a0e355708bf1a4fb59848cef4cbd9b36ed978d0126b46783b55d1f",
+      "width": 873,
+      "height": 1552,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/others-project-images/curved-atrium-balustrade.jpg",
+      "bytes": 342984,
+      "sha256": "73c1571a2352fb0f6232ebbe239b81550601deee67a14ef099a4bcf16647df8f",
+      "width": 1600,
+      "height": 1200,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/others-project-images/custom-bar-glass-rack.jpg",
+      "bytes": 177003,
+      "sha256": "6ea6a7f52a8da11a967c759231712410334507e260d00b889ebbc2e9e09fb5e3",
+      "width": 1200,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/others-project-images/custom-staircase-stringer.jpg",
+      "bytes": 189073,
+      "sha256": "e149c41817307fa132d6f4e96456b2ea4951921b7f385c77ffb852c213a3557d",
+      "width": 1200,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/others-project-images/decorative-mesh-partition.jpg",
+      "bytes": 160575,
+      "sha256": "5d36c993b323a8ed6b884f73285ea3192012a0dc478de9a23be07b54f5b29b74",
+      "width": 1600,
+      "height": 1200,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/others-project-images/departure-hall-portal-frame.jpg",
+      "bytes": 180513,
+      "sha256": "ef2e497e1a9c9dfaccb38a0a9cb2e3093c92efc110aa3548e738f9e167abe0e1",
+      "width": 1200,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/others-project-images/directional-signage-pylon.jpg",
+      "bytes": 115979,
+      "sha256": "e79437f5edacc090227095e76e4baa8f6c6aef17e1f00ac60f8ad808f5d19ac8",
+      "width": 768,
+      "height": 1024,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/others-project-images/elevator-door-jamb-gold.jpg",
+      "bytes": 168429,
+      "sha256": "7b334f2434210c013c0d2d44af011d249febe751dbd6a95e65e56c6717cea7f4",
+      "width": 1200,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/others-project-images/escalator-soffit-cladding.jpg",
+      "bytes": 169512,
+      "sha256": "43964a53756c64144cceee97b1fce20dcf34cbfde4d924c04154fe1ea26dc45d",
+      "width": 972,
+      "height": 1296,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/others-project-images/glass-railing-shoe-cover.jpg",
+      "bytes": 186388,
+      "sha256": "a878ac7713d958d699c7177b2d3fe8c0a2d2ae3d74ea13c2a07c58b0f2f25f6a",
+      "width": 1200,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/others-project-images/lobby-portal-framing.jpg",
+      "bytes": 199190,
+      "sha256": "b3d408812f9c80baf8f4aec2d6898b2f224a50c8707e0de3d7e54d05736f024d",
+      "width": 1600,
+      "height": 1200,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/others-project-images/lobby-wall-niche-gold.jpg",
+      "bytes": 180745,
+      "sha256": "f929e7354caf225b711718f9eb538f3d5fc375881d437f8b0945710a48618dca",
+      "width": 1200,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/others-project-images/lounge-brass-reveal-detail.jpg",
+      "bytes": 55895,
+      "sha256": "5071846c9f125fc2850e3708e3ab5fc4436761db1f4debd846d0e1b02c535c08",
+      "width": 972,
+      "height": 1296,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/others-project-images/lounge-wall-niche-accents.jpg",
+      "bytes": 66257,
+      "sha256": "417276b593f1e8b1341218b2bab89881832bd66ab35e40feb2026712a0dca980",
+      "width": 1296,
+      "height": 972,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/others-project-images/mirror-gold-wall-profile.jpg",
+      "bytes": 205865,
+      "sha256": "0587971b5669173bfedc1bd2a16f2c5f7e7dd3cb9b3a7959474825fc05e4e6fd",
+      "width": 1200,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/others-project-images/outdoor-steel-canopy.jpg",
+      "bytes": 197021,
+      "sha256": "e585a3e0733bd9895d0e6391dcea6ec438046906a81f99034bd73b716c0644b8",
+      "width": 1200,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/others-project-images/perforated-acoustic-ceiling.jpg",
+      "bytes": 358938,
+      "sha256": "c76dc82b68854d52e413a4d9ec33c35ec1c04fe70ef53f9c531af81bd2c9ddbc",
+      "width": 1200,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/others-project-images/reception-desk-brass-trim.jpg",
+      "bytes": 221661,
+      "sha256": "fbede58a8ad96484fd41000e54923fb60ebcb14a8e70c4adbc6914f9fefa30e6",
+      "width": 1296,
+      "height": 972,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/others-project-images/recessed-ceiling-trim-gold.jpg",
+      "bytes": 234971,
+      "sha256": "9c3f1a4207403b6cb65533c4734a46fa6e2ef59bd829759bc3cb323cd2ae439e",
+      "width": 1600,
+      "height": 1200,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/others-project-images/slotted-air-grille.jpg",
+      "bytes": 131559,
+      "sha256": "3be9fd077e460a749abeee2eca076e960a8d0e6794f87c05d3bbd4d7ff5fd9ee",
+      "width": 1296,
+      "height": 972,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/others-project-images/spa-pool-stainless-trim.jpg",
+      "bytes": 278395,
+      "sha256": "82ff8f9d1572c5b77e1c29c569f7ab47ccd83fa3f602ef17b98fc625103cf11d",
+      "width": 1600,
+      "height": 1200,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/others-project-images/stainless-steel-escalator-sash.jpg",
+      "bytes": 274529,
+      "sha256": "95c64672ea7e6b90db33884ecbcb76f792cc0cc017ddefb98d5d89bb8dd7e0ae",
+      "width": 1200,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/others-project-images/suite-room-divider-brass.jpg",
+      "bytes": 226385,
+      "sha256": "ae6882721992ecfe038b7c66aac31abc58a0fefbfbcf0cbe38991b0ec5329dea",
+      "width": 1200,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/others-project-images/t2-bamboo-column-collar.jpg",
+      "bytes": 167315,
+      "sha256": "71ba6a92349d030316c66a7cdf16237b0795ec20c3b32f742014c0573143a6ea",
+      "width": 1200,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/others-project-images/t2-garden-steel-planter.jpg",
+      "bytes": 83236,
+      "sha256": "709a8cb369fbfd8a43d66676fd87f4018dda1f778c50020b23604ff962cef59b",
+      "width": 972,
+      "height": 1296,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/others-project-images/vanity-counter-metal-frame.jpg",
+      "bytes": 191843,
+      "sha256": "c45262a387290b07048b30ca0b4b2e0497990133260b5ea8553a28845fb045d4",
+      "width": 1599,
+      "height": 899,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/bangalore-t1-airport/WhatsApp Image 2026-07-10 at 10.00.56 AM (2).jpeg",
+      "bytes": 159637,
+      "sha256": "4c53c09f93b98d4968b8a8de77c2d7e7fe67dec73832c1dc6c6ecd6b162e11ef",
+      "width": 800,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/bangalore-t1-airport/WhatsApp Image 2026-07-10 at 9.57.18 AM (1).jpeg",
+      "bytes": 210223,
+      "sha256": "ce81884a98b095a544ea3cc9e934c68b8a3dc4a356123650b65dcfe97f501576",
+      "width": 1200,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/bangalore-t1-airport/WhatsApp Image 2026-07-10 at 9.57.18 AM.jpeg",
+      "bytes": 189227,
+      "sha256": "d57dd488a13cb080dafc7b7a64bff020f38dd568623dded786482b3d991f78c7",
+      "width": 1600,
+      "height": 1200,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/bangalore-t1-airport/WhatsApp Image 2026-07-10 at 9.57.19 AM (1).jpeg",
+      "bytes": 225641,
+      "sha256": "bf57ca1a2dcf112580182c03c73aed734f2f2d0bb5481ef1b8c16289af39a93f",
+      "width": 1600,
+      "height": 1200,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/bangalore-t1-airport/WhatsApp Image 2026-07-10 at 9.57.19 AM.jpeg",
+      "bytes": 191963,
+      "sha256": "246ec8c7e5d1e82fdd44542a4cbca25f7e012c8440b2f4d68b6a75c503922f1b",
+      "width": 1600,
+      "height": 1200,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/bangalore-t2-airport/IMG-20260708-WA0074.jpg",
+      "bytes": 333248,
+      "sha256": "d345636df733bfd5d4cffd0bbdf0b75d13fc6b286d7e7d71d8ac7ca7b5505b50",
+      "width": 1200,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/bangalore-t2-airport/IMG-20260708-WA0075.jpg",
+      "bytes": 234971,
+      "sha256": "9c3f1a4207403b6cb65533c4734a46fa6e2ef59bd829759bc3cb323cd2ae439e",
+      "width": 1600,
+      "height": 1200,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/bangalore-t2-airport/IMG-20260708-WA0076.jpg",
+      "bytes": 192591,
+      "sha256": "05a960cea51046111ec681e1f589149f8a448a620ae1fdf9f54530bc7d665aaf",
+      "width": 1200,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/bangalore-t2-airport/IMG-20260708-WA0077.jpg",
+      "bytes": 300060,
+      "sha256": "dbfcc46c5ebcf60b7689cdb4212d15ad6e2dfa1ca8e2e38f22140e3cce2c4dc5",
+      "width": 1200,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-atrium-balcony.jpg",
+      "bytes": 314999,
+      "sha256": "5a0017a2e8490a7813edf2ba8f7d0f22158066dfd0947b7e3663199b9c5adc4e",
+      "width": 1200,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-bar-metalwork.jpg",
+      "bytes": 250205,
+      "sha256": "42fe2a0fbee98ff0dbd473a458a216fc5f5f5d2d1c7fc1dc7ccd63dd1690883c",
+      "width": 1200,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-buffet-counter.jpg",
+      "bytes": 320267,
+      "sha256": "def0b8b1db9cc6229c74428295be53914a77f1b18934d440e32d82e09bb9ccdd",
+      "width": 1600,
+      "height": 1200,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-canopy-structure.jpg",
+      "bytes": 323767,
+      "sha256": "7eda61ed712b627e3335d783634e90d75a21d77ae7270ec0f878616dd3771a52",
+      "width": 1600,
+      "height": 1200,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-ceiling-profiles.jpg",
+      "bytes": 294030,
+      "sha256": "ee15b5ca3361ff55fa85e980c38168b2ff4ca192a862778235d7d6321af38fda",
+      "width": 1600,
+      "height": 1200,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-column-finish.jpg",
+      "bytes": 237591,
+      "sha256": "4da14349c95496649858f005b4d300e1dbb5ef4fb7ea0da25e143fe7231b8f03",
+      "width": 1600,
+      "height": 1200,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-corridor-trim.jpg",
+      "bytes": 370882,
+      "sha256": "c45218217ff0ce8232c1ec1d60ee5ab5f07d80a673c57be62374ad9cbd5f8ecd",
+      "width": 1200,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-decorative-grilles.jpg",
+      "bytes": 361964,
+      "sha256": "762d43259554f91a50b90d70c36fb445ffd1dc52f88736c282c4ea610b046298",
+      "width": 1600,
+      "height": 1200,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-door-frame.jpg",
+      "bytes": 391016,
+      "sha256": "fb871f4871205f69bd765910db9adb66e727eb4d7faf6514f12d344aeda6b685",
+      "width": 1200,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-elevator-cladding.jpg",
+      "bytes": 229706,
+      "sha256": "654519a034e0055635de0a13d853b77a077d5ddc383b67ef451b592833eec523",
+      "width": 1600,
+      "height": 1200,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-executive-lounge.jpg",
+      "bytes": 297675,
+      "sha256": "904aa4745edf3a2946c46fe82cdce7f18e066897b85279a913d27bcacc441435",
+      "width": 1200,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-facade-trim.jpg",
+      "bytes": 277542,
+      "sha256": "fe7d8cb8c223a1a83adad6f35f3d1fc3ae614d160aef112013023953f066525c",
+      "width": 1200,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-foyer-accents.jpg",
+      "bytes": 263623,
+      "sha256": "eb43ea3872bfb4fc8db06e45cc0d4b553688c75809965e13579d69993195b591",
+      "width": 1600,
+      "height": 1200,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-glass-railing.jpg",
+      "bytes": 336042,
+      "sha256": "2fbd6cfeb391166ed3b517b6b9693643191a8475539f2ae202982ebc22e68410",
+      "width": 1600,
+      "height": 1200,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-lift-architrave.jpg",
+      "bytes": 186323,
+      "sha256": "f4e019e16f74281935f8ef38d24963fc43f555d64036c8b0f61da4b05feaab24",
+      "width": 1600,
+      "height": 1200,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-lobby-atrium.jpg",
+      "bytes": 280569,
+      "sha256": "1998a9e0c8b837f880f6ae9270de2dadfa636d72706cabb2df528cf90c085b5f",
+      "width": 1600,
+      "height": 1200,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-lounge-partition.jpg",
+      "bytes": 256761,
+      "sha256": "afb0f1e6cab749854970d58c6cfb6fc3d2ccf8307f1ebc72c662a95c494b822a",
+      "width": 1200,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-mezzanine-edge.jpg",
+      "bytes": 318929,
+      "sha256": "0c3e34b4beafb52d4351183969a90a68db9bd615f18e417a9532656359c60a69",
+      "width": 1200,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-pillar-cladding.jpg",
+      "bytes": 353115,
+      "sha256": "74ae9b71dc5b834740aed8c247c3bee99fd4a41cfa72c3b9d6cef8b4c733a3fa",
+      "width": 1200,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-reception-backdrop.jpg",
+      "bytes": 278909,
+      "sha256": "65aa6efd04ea76dbaa9b6edd184f99ce15b31c5237425749ccb9a97da45929af",
+      "width": 1200,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-skirting-detail.jpg",
+      "bytes": 370961,
+      "sha256": "ba9c916fdad81671a1863dcae6fa90ccfab5f416c63b73ebcd28cb8f1069ff1f",
+      "width": 1600,
+      "height": 1200,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-spa-metalwork.jpg",
+      "bytes": 349502,
+      "sha256": "c059dde4fb34418b4bab3ce7153df6df1cbc69c7230b7aa741ecf167a5b7a371",
+      "width": 1200,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-staircase-balustrade.jpg",
+      "bytes": 203644,
+      "sha256": "cfba4cb3e3a68ee7fbd7a9ef0eb96b77c6afc423a6cd44cc82a6af4b7d12f826",
+      "width": 1200,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-suite-partitions.jpg",
+      "bytes": 333248,
+      "sha256": "d345636df733bfd5d4cffd0bbdf0b75d13fc6b286d7e7d71d8ac7ca7b5505b50",
+      "width": 1200,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-vanity-frames.jpg",
+      "bytes": 302999,
+      "sha256": "ebe610450a8559c67799753a1140a5241a050307193836b3fd60453efce7c60c",
+      "width": 1600,
+      "height": 1200,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-window-reveals.jpg",
+      "bytes": 314764,
+      "sha256": "c3124936274cf6fc18a9a8ba7ad9319e4e15bb5147c1d2c8df3985ec4037213b",
+      "width": 1600,
+      "height": 1200,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/card-lounge-international-airport/1-lounge-divider-screen.jpg",
+      "bytes": 167315,
+      "sha256": "71ba6a92349d030316c66a7cdf16237b0795ec20c3b32f742014c0573143a6ea",
+      "width": 1200,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/card-lounge-international-airport/lounge-accent-lighting.jpg",
+      "bytes": 172962,
+      "sha256": "ebe233bc9bce8f5cbbb8408376aa672ace2825d24501e54b7c835d9e98e27a6a",
+      "width": 739,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/card-lounge-international-airport/lounge-bar-backdrop.jpg",
+      "bytes": 160575,
+      "sha256": "5d36c993b323a8ed6b884f73285ea3192012a0dc478de9a23be07b54f5b29b74",
+      "width": 1600,
+      "height": 1200,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/card-lounge-international-airport/lounge-ceiling-canopy.jpg",
+      "bytes": 278395,
+      "sha256": "82ff8f9d1572c5b77e1c29c569f7ab47ccd83fa3f602ef17b98fc625103cf11d",
+      "width": 1600,
+      "height": 1200,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/card-lounge-international-airport/lounge-pillar-cladding.jpg",
+      "bytes": 256626,
+      "sha256": "c3b07364a724ba9b4e0986c0accc76027826db00fae62e8e29bf23b725f6c36e",
+      "width": 1200,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/card-lounge-international-airport/lounge-reception-fascia.jpg",
+      "bytes": 284010,
+      "sha256": "53320e9578b991aaa1345c15d76b24220c4ca0b33248256d8079d9384245e31a",
+      "width": 1600,
+      "height": 1200,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/card-lounge-international-airport/lounge-wall-paneling.jpg",
+      "bytes": 191843,
+      "sha256": "c45262a387290b07048b30ca0b4b2e0497990133260b5ea8553a28845fb045d4",
+      "width": 1599,
+      "height": 899,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/Cooper chimney , Navi Mumbai/WhatsApp Image 2026-07-10 at 10.00.56 AM (1).jpeg",
+      "bytes": 157629,
+      "sha256": "b1e73748cccd8194a7d97bafb0b617bea9a79b5288aa5e936f55a102aec47ffa",
+      "width": 800,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/Cooper chimney , Navi Mumbai/WhatsApp Image 2026-07-10 at 10.00.56 AM.jpeg",
+      "bytes": 159637,
+      "sha256": "4c53c09f93b98d4968b8a8de77c2d7e7fe67dec73832c1dc6c6ecd6b162e11ef",
+      "width": 800,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/Cooper chimney , Navi Mumbai/WhatsApp Image 2026-07-10 at 10.00.57 AM (1).jpeg",
+      "bytes": 171860,
+      "sha256": "4ffd278aea4d369af14e0996194d5fd6c525aad9478eb3c76366458bb05f1326",
+      "width": 1600,
+      "height": 800,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/Cooper chimney , Navi Mumbai/WhatsApp Image 2026-07-10 at 10.00.57 AM (2).jpeg",
+      "bytes": 208397,
+      "sha256": "86e8a24a2410b5b6c47e25fc365057c4cb80e24a5eafdf62b8159f159399fd68",
+      "width": 1600,
+      "height": 800,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/Cooper chimney , Navi Mumbai/WhatsApp Image 2026-07-10 at 10.00.57 AM.jpeg",
+      "bytes": 151375,
+      "sha256": "098df662f680ef43ce52cdc54db15584e5c1dde2613742abf737a8db44302a23",
+      "width": 800,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/Cooper chimney , Navi Mumbai/WhatsApp Image 2026-07-10 at 10.00.58 AM (1).jpeg",
+      "bytes": 195890,
+      "sha256": "61a0518fc39aaa72fec3130be5044c4f842249152b7c6bfb8ddd66fac4da405c",
+      "width": 1600,
+      "height": 800,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/Cooper chimney , Navi Mumbai/WhatsApp Image 2026-07-10 at 10.00.58 AM (2).jpeg",
+      "bytes": 128016,
+      "sha256": "a885d4f085dae4f060f2ca61abd8574651d84582044e3b7d7710e68384d19a37",
+      "width": 1600,
+      "height": 800,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/Cooper chimney , Navi Mumbai/WhatsApp Image 2026-07-10 at 10.00.58 AM (3).jpeg",
+      "bytes": 166221,
+      "sha256": "76c88ea03948e3506d13e504647191c562d34d9e40858505b4b629ac5f367ce6",
+      "width": 1600,
+      "height": 800,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/Cooper chimney , Navi Mumbai/WhatsApp Image 2026-07-10 at 10.00.58 AM.jpeg",
+      "bytes": 132779,
+      "sha256": "b708d9a54a63952aa3124a2906c954abf777405c2312c3cd6efe3005dfdd6938",
+      "width": 1600,
+      "height": 800,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/kempegowda-airport/display-counter.jpg",
+      "bytes": 115178,
+      "sha256": "2024df21158455f33d8a3ff8cd1edd0ee1d648af1f81b46bc1b32e0421a89a3a",
+      "width": 960,
+      "height": 1280,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/kempegowda-airport/entrance-lobby.jpg",
+      "bytes": 140864,
+      "sha256": "5387918d2a0c1e20f1249d12dc5c7d479fe12d52b4e2b7ea4ea7b152841e1c15",
+      "width": 867,
+      "height": 1156,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/kempegowda-airport/feature-wall.jpg",
+      "bytes": 120835,
+      "sha256": "2fd8c4b12ae19f39d706583174bf10dd8de317c01d03da4604c9e324d7b2ef8a",
+      "width": 1156,
+      "height": 867,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/kempegowda-airport/premium-wall-panel.jpg",
+      "bytes": 94975,
+      "sha256": "7fbea4a33e783d57c233fa3a4211b46648330b7d315730bb019f47c73b1e3d6f",
+      "width": 960,
+      "height": 1280,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/kempegowda-airport/washroom-cladding.jpg",
+      "bytes": 136286,
+      "sha256": "80d6b3f5dbeec9839dffbdca34b99e27b3ffa2645db887d2b580823370789248",
+      "width": 1156,
+      "height": 867,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/Metal-Decorative-Partition/WhatsApp Image 2026-07-10 at 10.51.28 AM.jpeg",
+      "bytes": 148816,
+      "sha256": "b55fa443c00385e5933d785eb5222ab54cafdaa2a0a221409593ab7d8a2f8718",
+      "width": 777,
+      "height": 781,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/Metal-Decorative-Partition/WhatsApp Image 2026-07-10 at 10.56.37 AM.jpeg",
+      "bytes": 223262,
+      "sha256": "f56c39a7f2cdca06a10b951afd54347ab39f585b286e0fe76c5dbc93bad17e87",
+      "width": 1600,
+      "height": 1200,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/Metal-Decorative-Partition/WhatsApp Image 2026-07-10 at 10.56.38 AM.jpeg",
+      "bytes": 210267,
+      "sha256": "1e141bfc677d7340c1f43671e5e05d5340132912e384ef693557fe2f0dd2c3d3",
+      "width": 1200,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/Metal-Decorative-Partition/WhatsApp Image 2026-07-10 at 11.10.57 AM.jpeg",
+      "bytes": 84105,
+      "sha256": "feb508464d13435209b69d49ca44a15bec66ffa685855a7fa9c21eceda464117",
+      "width": 700,
+      "height": 700,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/Metal-Decorative-Partition/WhatsApp Image 2026-07-10 at 12.39.40 AM (1).jpeg",
+      "bytes": 189073,
+      "sha256": "e149c41817307fa132d6f4e96456b2ea4951921b7f385c77ffb852c213a3557d",
+      "width": 1200,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/prestige-Experience-center/1.jpg",
+      "bytes": 181388,
+      "sha256": "67c67a7fd006b1e13de9898334c49addf89b37be28a93a21fdcfaaef654a3104",
+      "width": 1599,
+      "height": 1186,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/prestige-Experience-center/2.jpg",
+      "bytes": 121312,
+      "sha256": "b4417213447256bd0efbbb62fa22722347183f0f07ed39f0d1fa02cf0cb75b4e",
+      "width": 1600,
+      "height": 800,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/projects/prestige-Experience-center/3.jpg",
+      "bytes": 180513,
+      "sha256": "ef2e497e1a9c9dfaccb38a0a9cb2e3093c92efc110aa3548e738f9e167abe0e1",
+      "width": 1200,
+      "height": 1600,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/services/brass-footrail.jpeg",
+      "bytes": 431961,
+      "sha256": "b1bc181181d04eaf87acf42d53852ba4893d0bcd06ddfed73b4e029ed8cfbedc",
+      "width": 2048,
+      "height": 2732,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/services/Lift-metal-jamb.jpeg",
+      "bytes": 383238,
+      "sha256": "068ae38207e09255ba77a2ce918723c68d1c981dd3eee3acd05127c2a4b8c67a",
+      "width": 2048,
+      "height": 2732,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/services/metal-portal-2.jpeg",
+      "bytes": 618922,
+      "sha256": "0f2a80a5588300b007aa54aa0cf6acb9d0d2021a09391b95c78c8f8fdc8ae5d5",
+      "width": 2048,
+      "height": 2732,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/services/metal-portal.jpeg",
+      "bytes": 166665,
+      "sha256": "ea657b698702baafbf788b102435740ec7b2852c8bbd878302094f5d9d5eddf8",
+      "width": 2048,
+      "height": 1536,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/services/metal-shelves.jpeg",
+      "bytes": 277970,
+      "sha256": "4c62c1dd2795486e331bcce3e3b6bfd9d2af9601a65a2af5bc7e6c0bb2893779",
+      "width": 2048,
+      "height": 2760,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/steel/services/staircase.jpeg",
+      "bytes": 262531,
+      "sha256": "ad3dbebdc645165d0f09be9f090214df5ef8256dc4397a9d6aa36890e4aa4d07",
+      "width": 2048,
+      "height": 2732,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/gallery/after.jpeg",
+      "bytes": 136286,
+      "sha256": "80d6b3f5dbeec9839dffbdca34b99e27b3ffa2645db887d2b580823370789248",
+      "width": 1156,
+      "height": 867,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/gallery/before.jpeg",
+      "bytes": 284148,
+      "sha256": "fd8c6b75a8e9c1edc85729e999c6adf36c46a503ed64fc564f944755d6b6fcaa",
+      "width": 1600,
+      "height": 1200,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/gallery/fineart-header.png",
+      "bytes": 13736990,
+      "sha256": "07292ad427552a693d635b83902e80030b14a28216f1b058ba153daa6103a1bb",
+      "width": 3225,
+      "height": 2512,
+      "mode": "RGBA"
+    },
+    {
+      "path": "public/images/gallery/homeimg.jpeg",
+      "bytes": 234971,
+      "sha256": "9c3f1a4207403b6cb65533c4734a46fa6e2ef59bd829759bc3cb323cd2ae439e",
+      "width": 1600,
+      "height": 1200,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/gallery/metal header.jpg",
+      "bytes": 284010,
+      "sha256": "53320e9578b991aaa1345c15d76b24220c4ca0b33248256d8079d9384245e31a",
+      "width": 1600,
+      "height": 1200,
+      "mode": "RGB"
+    },
+    {
+      "path": "public/images/gallery/metal-header.jpeg",
+      "bytes": 136286,
+      "sha256": "80d6b3f5dbeec9839dffbdca34b99e27b3ffa2645db887d2b580823370789248",
+      "width": 1156,
+      "height": 867,
+      "mode": "RGB"
+    }
+  ]
+}

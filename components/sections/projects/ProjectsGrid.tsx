@@ -1,10 +1,10 @@
-'use client';
+﻿'use client';
 
 import { useState, useMemo, useEffect } from 'react';
 import { useSearchParams } from 'next/navigation';
 import { motion, AnimatePresence } from 'framer-motion';
-import Image from 'next/image';
-import { Search, Filter, X, ArrowRight, Grid3X3, List } from 'lucide-react';
+import { getOptimizedImage, getVariantUrl } from '@/lib/image-manifest/loader';
+import { Search, Filter, X, Grid3X3, List } from 'lucide-react';
 import { SectionReveal } from '@/components/shared/SectionReveal';
 import { steelProjects, artProjects, artworks, artCategories, SteelProject } from '@/lib/data';
 import { SteelProjectGallery } from '@/components/sections/steel/SteelProjectGallery';
@@ -199,8 +199,9 @@ export function ProjectsGrid({ initialSteelProjects }: ProjectsGridProps) {
             : "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
           }>
             <AnimatePresence mode="popLayout">
-              {filteredItems.map((item, index) => {
-                const imgObj = item.images[0];
+              {filteredItems.map((item) => {
+                const imgObj = item.images?.[0];
+                if (!imgObj) return null;
                 const src = typeof imgObj === 'string' ? imgObj : imgObj.src;
                 const alt = typeof imgObj === 'string' ? item.title : imgObj.alt || item.title;
 
@@ -212,20 +213,22 @@ export function ProjectsGrid({ initialSteelProjects }: ProjectsGridProps) {
                       initial={{ opacity: 0, scale: 0.9 }}
                       animate={{ opacity: 1, scale: 1 }}
                       exit={{ opacity: 0, scale: 0.9 }}
-                      transition={{ duration: 0.4, delay: index * 0.05 }}
+                      transition={{ duration: 0.4 }}
                       className="group cursor-pointer"
                       onClick={() => setSelectedProject(item.id)}
                     >
                       {/* Project Card Image Container */}
                       <div className="relative overflow-hidden rounded-xl mb-3 aspect-square bg-brand-primary border border-black/5 shadow-sm">
-                        <Image
-                          src={src}
+                        {(() => { const o=getOptimizedImage(src); const s=(o?.thumb?getVariantUrl(o.thumb):undefined)||src; const ss=o?.variants?.map(v=>`${getVariantUrl(v)} ${v.width}w`).join(', '); return (
+                        <img
+                          src={s}
+                          srcSet={ss}
                           alt={alt}
-                          fill
                           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, (max-width: 1280px) 33vw, 25vw"
-                          className="object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03]"
+                          className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03]"
                           loading="lazy"
-                        />
+                          decoding="async"
+                        /> ); })()}
                       </div>
                       <h3 className="font-playfair text-lg text-brand-text group-hover:text-brand-secondary transition-colors">
                         {item.title}
@@ -241,20 +244,22 @@ export function ProjectsGrid({ initialSteelProjects }: ProjectsGridProps) {
                     initial={{ opacity: 0, scale: 0.9 }}
                     animate={{ opacity: 1, scale: 1 }}
                     exit={{ opacity: 0, scale: 0.9 }}
-                    transition={{ duration: 0.4, delay: index * 0.05 }}
+                    transition={{ duration: 0.4 }}
                     className="group cursor-pointer"
                     onClick={() => setSelectedProject(item.id)}
                   >
                     {/* Project Card Image Container */}
                     <div className="relative overflow-hidden rounded-xl mb-0 aspect-[4/3] bg-brand-primary border border-black/5 group-hover:border-brand-secondary/30 transition-colors duration-300">
-                      <Image
-                        src={src}
+                      {(() => { const o=getOptimizedImage(src); const s=(o?.thumb?getVariantUrl(o.thumb):undefined)||src; const ss=o?.variants?.map(v=>`${getVariantUrl(v)} ${v.width}w`).join(', '); return (
+                      <img
+                        src={s}
+                        srcSet={ss}
                         alt={alt}
-                        fill
                         sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                        className="object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+                        className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
                         loading="lazy"
-                      />
+                        decoding="async"
+                      /> ); })()}
                     </div>
                   </motion.div>
                 );
@@ -267,8 +272,9 @@ export function ProjectsGrid({ initialSteelProjects }: ProjectsGridProps) {
         {viewMode === 'list' && selectedCategory !== 'Steel' && (
           <div className="space-y-6">
             <AnimatePresence mode="popLayout">
-              {filteredItems.map((item, index) => {
-                const imgObj = item.images[0];
+              {filteredItems.map((item) => {
+                const imgObj = item.images?.[0];
+                if (!imgObj) return null;
                 const src = typeof imgObj === 'string' ? imgObj : imgObj.src;
                 const alt = typeof imgObj === 'string' ? item.title : imgObj.alt || item.title;
 
@@ -280,19 +286,13 @@ export function ProjectsGrid({ initialSteelProjects }: ProjectsGridProps) {
                       initial={{ opacity: 0, y: 20 }}
                       animate={{ opacity: 1, y: 0 }}
                       exit={{ opacity: 0, y: -20 }}
-                      transition={{ duration: 0.4, delay: index * 0.05 }}
+                      transition={{ duration: 0.4 }}
                       className="group flex flex-col md:flex-row gap-6 p-6 bg-white rounded-xl shadow-sm hover:shadow-md transition-shadow duration-300 cursor-pointer items-center"
                       onClick={() => setSelectedProject(item.id)}
                     >
                       <div className="relative md:w-48 h-32 rounded-lg overflow-hidden shrink-0 aspect-[4/3] bg-brand-primary mb-0">
-                        <Image
-                          src={src}
-                          alt={alt}
-                          fill
-                          sizes="200px"
-                          className="object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03]"
-                          loading="lazy"
-                        />
+                        {(() => { const o=getOptimizedImage(src); const s=(o?.thumb?getVariantUrl(o.thumb):undefined)||src; const ss=o?.variants?.map(v=>`${getVariantUrl(v)} ${v.width}w`).join(', '); return (
+                        <img src={s} srcSet={ss} alt={alt} sizes="200px" className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03]" loading="lazy" decoding="async" /> ); })()}
                       </div>
                       <div className="flex flex-col justify-center">
                         <h3 className="font-playfair text-xl text-[#0D1321] group-hover:text-[#748CAB] transition-colors">
@@ -310,19 +310,13 @@ export function ProjectsGrid({ initialSteelProjects }: ProjectsGridProps) {
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
                     exit={{ opacity: 0, y: -20 }}
-                    transition={{ duration: 0.4, delay: index * 0.05 }}
+                    transition={{ duration: 0.4 }}
                     className="group flex flex-col md:flex-row gap-6 p-6 bg-white rounded-xl shadow-sm hover:shadow-md transition-shadow duration-300 cursor-pointer"
                     onClick={() => setSelectedProject(item.id)}
                   >
                     <div className="relative md:w-48 h-32 rounded-lg overflow-hidden shrink-0 aspect-[4/3] bg-brand-primary mb-0">
-                      <Image
-                        src={src}
-                        alt={alt}
-                        fill
-                        sizes="200px"
-                        className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
-                        loading="lazy"
-                      />
+                      {(() => { const o=getOptimizedImage(src); const s=(o?.thumb?getVariantUrl(o.thumb):undefined)||src; const ss=o?.variants?.map(v=>`${getVariantUrl(v)} ${v.width}w`).join(', '); return (
+                      <img src={s} srcSet={ss} alt={alt} sizes="200px" className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" decoding="async" /> ); })()}
                     </div>
                   </motion.div>
                 );
@@ -366,35 +360,34 @@ export function ProjectsGrid({ initialSteelProjects }: ProjectsGridProps) {
               >
                 <SteelProjectGallery project={selected as any} onClose={() => setSelectedProject(null)} />
               </motion.div>
-             ) : (
-              <motion.div
-                initial={{ scale: 0.95, opacity: 0 }}
-                animate={{ scale: 1, opacity: 1 }}
-                exit={{ scale: 0.95, opacity: 0 }}
-                transition={{ type: 'spring', damping: 25, stiffness: 200 }}
-                className="relative max-w-full max-h-[85vh] aspect-auto flex items-center justify-center"
-                onClick={(e) => e.stopPropagation()}
-              >
-                <div className="relative overflow-hidden">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
-                    src={typeof selected.images[0] === 'string' ? selected.images[0] : (selected.images[0] as any).src}
-                    alt={selected.title}
-                    className="max-w-[90vw] max-h-[80vh] object-contain rounded-lg shadow-2xl border border-white/10"
-                  />
-                  {/* Branded Watermark overlay */}
-                  <div className="absolute bottom-4 right-4 w-[12%] min-w-[70px] max-w-[150px] aspect-[1402/567] z-10 pointer-events-none select-none opacity-15">
-                    <Image
-                      src="/images/watermark.webp"
-                      alt="Aakriti Atelier Watermark"
-                      width={140}
-                      height={57}
-                      className="w-full h-full object-contain"
-                    />
+            ) : (() => {
+              const selectedImg = selected.images?.[0];
+              if (!selectedImg) return null;
+              const selectedSrc = typeof selectedImg === 'string' ? selectedImg : (selectedImg as any).src;
+              const selectedAlt = typeof selectedImg === 'string' ? selected.title : ((selectedImg as any).alt || selected.title);
+              return (
+                <motion.div
+                  initial={{ scale: 0.95, opacity: 0 }}
+                  animate={{ scale: 1, opacity: 1 }}
+                  exit={{ scale: 0.95, opacity: 0 }}
+                  transition={{ type: 'spring', damping: 25, stiffness: 200 }}
+                  className="relative max-w-full max-h-[85vh] aspect-auto flex items-center justify-center"
+                  onClick={(e) => e.stopPropagation()}
+                >
+                  <div className="relative overflow-hidden">
+                    {(() => { const o=getOptimizedImage(selectedSrc); const s=(o?.fullscreen?getVariantUrl(o.fullscreen):undefined)||selectedSrc; const ss=o?.variants?.map(v=>`${getVariantUrl(v)} ${v.width}w`).join(', '); return (
+                    <img
+                      src={s}
+                      srcSet={ss}
+                      sizes="90vw"
+                      alt={selectedAlt}
+                      className="max-w-[90vw] max-h-[80vh] object-contain rounded-lg shadow-2xl border border-white/10"
+                      decoding="async"
+                    /> ); })()}
                   </div>
-                </div>
-              </motion.div>
-            )}
+                </motion.div>
+              );
+            })()}
           </motion.div>
         )}
       </AnimatePresence>

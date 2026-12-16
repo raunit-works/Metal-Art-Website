@@ -1,19 +1,19 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import Image from 'next/image';
 
 export function ProjectsHero() {
   return (
     <section className="relative min-h-[50vh] bg-brand-primary flex items-center justify-center overflow-hidden">
       <div className="absolute inset-0">
-        <Image
-          src="/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-canopy-structure.jpg"
-          alt="Completed architectural works and fine art projects background"
-          fill
-          priority
+        <img
+          src="/images-optimized/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-canopy-structure__w960.webp"
+          srcSet="/images-optimized/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-canopy-structure__w1280.webp 1280w, /images-optimized/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-canopy-structure__w1600.webp 1600w, /images-optimized/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-canopy-structure__w480.webp 480w, /images-optimized/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-canopy-structure__w640.webp 640w, /images-optimized/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-canopy-structure__w960.webp 960w"
           sizes="100vw"
-          className="object-cover object-center"
+          alt="Hero background"
+          className="absolute inset-0 w-full h-full object-cover opacity-50 grayscale"
+          fetchPriority="high"
+          decoding="async"
         />
         <div className="absolute inset-0 bg-brand-primary/80" />
       </div>

@@ -1,11 +1,12 @@
 'use client';
 
-import { useState, useMemo } from 'react';
+import { useState, useMemo, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Search, X, ZoomIn, Filter } from 'lucide-react';
-import Image from 'next/image';
 import { SectionReveal } from '@/components/shared/SectionReveal';
 import { artworks, artCategories } from '@/lib/data';
+import { getOptimizedImage } from '@/lib/image-manifest/loader';
+import { ReliableImage } from '@/components/shared/ReliableImage';
 
 const categories = ['All', ...artCategories];
 
@@ -15,6 +16,7 @@ export function ArtGallery() {
   const [selectedArtwork, setSelectedArtwork] = useState<string | null>(null);
   const [showFilters, setShowFilters] = useState(false);
 
+  const [visibleCount, setVisibleCount] = useState(18);
   const filteredArtworks = useMemo(() => {
     return artworks.filter((artwork) => {
       const matchesCategory = selectedCategory === 'All' || artwork.category === selectedCategory;
@@ -23,6 +25,9 @@ export function ArtGallery() {
       return matchesCategory && matchesSearch;
     });
   }, [selectedCategory, searchQuery]);
+
+  useEffect(() => { setVisibleCount(18); }, [selectedCategory, searchQuery]);
+  const visibleArtworks = filteredArtworks.slice(0, visibleCount);
 
   const selected = artworks.find((a) => a.id === selectedArtwork);
 
@@ -45,9 +50,10 @@ export function ArtGallery() {
           <div className="mb-12">
             <div className="flex flex-col md:flex-row items-center gap-4 mb-6">
               <div className="relative flex-1 w-full">
-                <Search size={18} className="absolute left-4 top-1/2 -translate-y-1/2 text-[#666666]" />
+                <Search size={18} className="absolute left-4 top-1/2 -translate-y-1/2 text-[#555555]" />
                 <input
                   type="text"
+                  aria-label="Search artworks"
                   placeholder="Search artworks..."
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
@@ -56,7 +62,7 @@ export function ArtGallery() {
               </div>
               <button
                 onClick={() => setShowFilters(!showFilters)}
-                className="flex items-center gap-2 px-6 py-3 border border-[#E8E4DD] rounded-lg bg-white hover:bg-[#F3EEE5] transition-colors md:hidden text-[#666666]"
+                className="flex items-center gap-2 px-6 py-3 border border-[#E8E4DD] rounded-lg bg-white hover:bg-[#F3EEE5] transition-colors md:hidden text-[#555555]"
               >
                 <Filter size={18} />
                 Filters
@@ -71,7 +77,7 @@ export function ArtGallery() {
                    className={`px-4 py-2 rounded-full text-sm transition-all border ${
                      selectedCategory === category
                        ? 'bg-[#B08D57] border-[#B08D57] text-[#FCFBF8]'
-                       : 'bg-transparent border-[#E8E4DD] text-[#666666] hover:bg-[#F3EEE5] hover:text-[#111111]'
+                       : 'bg-transparent border-[#E8E4DD] text-[#555555] hover:bg-[#F3EEE5] hover:text-[#111111]'
                    }`}
                 >
                   {category}
@@ -84,7 +90,7 @@ export function ArtGallery() {
         {/* Masonry Grid */}
         <div className="columns-1 sm:columns-2 lg:columns-3 gap-6 space-y-6">
           <AnimatePresence mode="popLayout">
-            {filteredArtworks.map((artwork) => (
+            {visibleArtworks.map((artwork) => (
               <motion.div
                 key={artwork.id}
                 layout
@@ -97,28 +103,18 @@ export function ArtGallery() {
                 onClick={() => setSelectedArtwork(artwork.id)}
               >
                 <div className="relative overflow-hidden group/image">
-                  <Image
+                  {(() => { const o = getOptimizedImage(artwork.image); return (
+                  <ReliableImage
                     src={artwork.image}
                     alt={artwork.title}
-                    width={600}
-                    height={600}
+                    width={o?.original_width || 600}
+                    height={o?.original_height || 600}
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                     className="w-full h-auto object-cover"
                     loading="lazy"
-                  />
-                  {/* Subtle Image Overlay */}
+                    prefer="thumb"
+                  /> ); })()}
                   <div className="absolute inset-0 bg-[#0D1321]/15 opacity-0 group-hover/image:opacity-100 transition-opacity duration-300 pointer-events-none" />
-
-                  {/* Branded Watermark overlay */}
-                  <div className="absolute bottom-4 right-4 w-[12%] min-w-[50px] max-w-[90px] aspect-[1402/567] z-10 pointer-events-none select-none opacity-15">
-                    <Image
-                      src="/images/watermark.webp"
-                      alt="Aakriti Atelier Watermark"
-                      width={140}
-                      height={57}
-                      className="w-full h-full object-contain"
-                    />
-                  </div>
                 </div>
               </motion.div>
             ))}
@@ -127,7 +123,14 @@ export function ArtGallery() {
 
         {filteredArtworks.length === 0 && (
           <div className="text-center py-16">
-            <p className="text-brand-text/60 text-lg">No artworks found matching your criteria.</p>
+            <p className="text-[#555555] text-lg">No artworks found matching your criteria.</p>
+          </div>
+        )}
+        {visibleCount < filteredArtworks.length && (
+          <div className="mt-10 flex justify-center">
+            <button onClick={() => setVisibleCount((c) => Math.min(c + 18, filteredArtworks.length))} className="px-6 py-3 border border-[#D4C9B8] text-[#555555] hover:bg-[#F3EEE5] transition-colors rounded-md text-sm tracking-wide">
+              Load more artworks ({filteredArtworks.length - visibleCount} remaining)
+            </button>
           </div>
         )}
       </div>
@@ -159,23 +162,15 @@ export function ArtGallery() {
               className="relative max-w-full max-h-[85vh] aspect-auto flex items-center justify-center"
               onClick={(e) => e.stopPropagation()}
             >
-              <div className="relative overflow-hidden">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
+              <div className="relative overflow-hidden min-w-[50vw] min-h-[40vh]">
+                <ReliableImage
                   src={selected.image}
                   alt={selected.title}
-                  className="max-w-[90vw] max-h-[80vh] object-contain rounded-lg shadow-2xl border border-white/10"
+                  prefer="fullscreen"
+                  sizes="90vw"
+                  loading="eager"
+                  className="max-w-[90vw] max-h-[80vh] w-auto h-auto object-contain rounded-lg shadow-2xl border border-white/10"
                 />
-                {/* Branded Watermark overlay */}
-                <div className="absolute bottom-4 right-4 w-[12%] min-w-[70px] max-w-[150px] aspect-[1402/567] z-10 pointer-events-none select-none opacity-15">
-                  <Image
-                    src="/images/watermark.webp"
-                    alt="Aakriti Atelier Watermark"
-                    width={140}
-                    height={57}
-                    className="w-full h-full object-contain"
-                  />
-                </div>
               </div>
             </motion.div>
           </motion.div>

@@ -1,0 +1,953 @@
+{
+  "moved": 189,
+  "skipped": 0,
+  "errors": [],
+  "moved_items": [
+    {
+      "path": "public/images/arts/digital/010.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\digital\\010.jpg",
+      "sha256": "6fd4697d495217d699844cdf9b7382852edc79795b9edb16e822ec26e1297dc8"
+    },
+    {
+      "path": "public/images/arts/digital/dsdsd.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\digital\\dsdsd.jpg",
+      "sha256": "79448fdb7a6a2c15fd917d970cc1289e960a786674154ee07bb7f638b1d186df"
+    },
+    {
+      "path": "public/images/arts/digital/elvis.png",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\digital\\elvis.png",
+      "sha256": "6f1f7fb0ee884d9f07c67de3d7a3ccc04f21ad6a2d97ef48b9bcc954f00d8656"
+    },
+    {
+      "path": "public/images/arts/digital/Elvis1.png",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\digital\\Elvis1.png",
+      "sha256": "68f8bc0d9d049085ef3cc7f119ade6d710de2497fe69b9c178034cc2d9e3ee3c"
+    },
+    {
+      "path": "public/images/arts/digital/isometric.png",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\digital\\isometric.png",
+      "sha256": "281ffa81d9a08fe6115472808cf6d30e3b28fc17d6e060f29596cab09e0d1705"
+    },
+    {
+      "path": "public/images/arts/digital/jbj.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\digital\\jbj.jpg",
+      "sha256": "bb01522178baff382d3eba925fa4bd36aae6cca3b9e4fddb5775ac1f04de8980"
+    },
+    {
+      "path": "public/images/arts/digital/Radha Krishna.png",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\digital\\Radha Krishna.png",
+      "sha256": "5e5ee6155b51b27ccfac06f340a84528418bc41896395e9fb5083dad3e60912f"
+    },
+    {
+      "path": "public/images/arts/logos/000000.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\logos\\000000.jpg",
+      "sha256": "b1f5296912a5ed6b19758036eebf80bc4bc0fa986642dbc72cc3084dc52d00ca"
+    },
+    {
+      "path": "public/images/arts/logos/aqua11.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\logos\\aqua11.jpg",
+      "sha256": "cdccfefeedd5eb7b56c81f088181b5015de0378aa44ef85e7ce8c3d1d1bfecf4"
+    },
+    {
+      "path": "public/images/arts/logos/dhyas (2).jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\logos\\dhyas (2).jpg",
+      "sha256": "f765c60510e698adf5c7b6b1ca1ab4df0bbd8d4f7235e17f6d2a5ac863c01606"
+    },
+    {
+      "path": "public/images/arts/logos/drawing.png",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\logos\\drawing.png",
+      "sha256": "9e02acdd70082a21f610ec2186d23a0e60f38fc844afa3d75a2faa7a6802b30e"
+    },
+    {
+      "path": "public/images/arts/logos/rashmi.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\logos\\rashmi.jpg",
+      "sha256": "c30209758aecf08c2b50be9133115e0ad32cf5befa54d288b13341f519a3342f"
+    },
+    {
+      "path": "public/images/arts/logos/Screenshot 2026-07-03 225620.png",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\logos\\Screenshot 2026-07-03 225620.png",
+      "sha256": "03c6a589165f9507d7f6f1f1df3d1c50f18252f4b8eeb5578150242b529151cd"
+    },
+    {
+      "path": "public/images/arts/logos/Screenshot 2026-07-03 225813.png",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\logos\\Screenshot 2026-07-03 225813.png",
+      "sha256": "ed3a3f5257f765ee5d28050b4d6ea3aee6b57997cf84f13589b83006737d6d37"
+    },
+    {
+      "path": "public/images/arts/logos/Screenshot 2026-07-03 225919.png",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\logos\\Screenshot 2026-07-03 225919.png",
+      "sha256": "83252e7fec0b9060d6a31d8f4be869823fdeff94f9cc8797bec90569def613db"
+    },
+    {
+      "path": "public/images/arts/logos/Screenshot 2026-07-03 225931.png",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\logos\\Screenshot 2026-07-03 225931.png",
+      "sha256": "00af127f6d17d005845e405821000b65437bcb2e5060af93133853844c305167"
+    },
+    {
+      "path": "public/images/arts/logos/Screenshot 2026-07-03 230301.png",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\logos\\Screenshot 2026-07-03 230301.png",
+      "sha256": "6d1e2b4f1079fde42d7ed54c4a32cbd7f49465606b58c1acb80e038a61772b4f"
+    },
+    {
+      "path": "public/images/arts/logos/Screenshot 2026-07-03 230329.png",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\logos\\Screenshot 2026-07-03 230329.png",
+      "sha256": "d0f93ef011b82c7a6b58fbaad8504a7b33846fb4b7262742e52821e5447e6146"
+    },
+    {
+      "path": "public/images/arts/logos/Screenshot 2026-07-03 231026.png",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\logos\\Screenshot 2026-07-03 231026.png",
+      "sha256": "7476acf4c2157a243166f6fa896ba83c8fa8c1092be75b54e4ea239153f9837c"
+    },
+    {
+      "path": "public/images/arts/logos/Screenshot 2026-07-03 231106.png",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\logos\\Screenshot 2026-07-03 231106.png",
+      "sha256": "5912697797aa73f12466b97142ea4aa712c806ee17c9bd5ebfc037c14e08c785"
+    },
+    {
+      "path": "public/images/arts/logos/Screenshot 2026-07-04 230213.png",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\logos\\Screenshot 2026-07-04 230213.png",
+      "sha256": "8c212c18e7468ebf8a3bb4fa1aff1fcd6fa022fd9180c67352135aa90bc47ed1"
+    },
+    {
+      "path": "public/images/arts/logos/sweta-graphics.png",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\logos\\sweta-graphics.png",
+      "sha256": "4af9bd9f1c113f72251cf1453f841c890463d0eb6358d3ebe32aba867f23618b"
+    },
+    {
+      "path": "public/images/arts/logos/ventuslogo.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\logos\\ventuslogo.jpg",
+      "sha256": "3c8f5cc5fc9a478eacdffaec0c506a4aa8490f2591db56ac97705f9b91510d58"
+    },
+    {
+      "path": "public/images/arts/miscellaneous/000044.png",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\miscellaneous\\000044.png",
+      "sha256": "b060a726a69c123c8374bb9ca11810e1b3b7d05b091dae6d64f942973e21bda6"
+    },
+    {
+      "path": "public/images/arts/miscellaneous/00017.JPG",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\miscellaneous\\00017.JPG",
+      "sha256": "286cfd389ad6849f998378f256ad89f72852dca3b1b4d1879053391723973f31"
+    },
+    {
+      "path": "public/images/arts/miscellaneous/00019.jpeg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\miscellaneous\\00019.jpeg",
+      "sha256": "84f8f39ebd03056650138231b9869897eace33745b8baa8ddf4e1f4a040b67aa"
+    },
+    {
+      "path": "public/images/arts/miscellaneous/00024.jpeg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\miscellaneous\\00024.jpeg",
+      "sha256": "8fa54a1bd95c71a474d3cead29702b1d2bb5970349e14d24b88932279bb856d9"
+    },
+    {
+      "path": "public/images/arts/miscellaneous/00026.jpeg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\miscellaneous\\00026.jpeg",
+      "sha256": "52117b4fcfc716e001a8225ab94024fcfd9d7decc3b678dc639d6029c9522ef0"
+    },
+    {
+      "path": "public/images/arts/miscellaneous/00027.jpeg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\miscellaneous\\00027.jpeg",
+      "sha256": "66b3ac168a4b3f78777393e6db141559b5b3d62555b5aa7b75c1e6733c297c49"
+    },
+    {
+      "path": "public/images/arts/miscellaneous/00029.jpeg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\miscellaneous\\00029.jpeg",
+      "sha256": "67a74ff7eae8b53c91cdfb752a65c97dd7fb7d850ac6cd1f72111319aad8b137"
+    },
+    {
+      "path": "public/images/arts/miscellaneous/00030.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\miscellaneous\\00030.jpg",
+      "sha256": "3991c1f591a4046cd01d5a3a5b6428a4c362c63d67532927c8224a68f282f0c4"
+    },
+    {
+      "path": "public/images/arts/miscellaneous/00031.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\miscellaneous\\00031.jpg",
+      "sha256": "00f693dc69c17cb4570174a2fc8632eb2444a1399e9ce491573de1548293a7f3"
+    },
+    {
+      "path": "public/images/arts/miscellaneous/circuit.png",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\miscellaneous\\circuit.png",
+      "sha256": "6e416b8e49f85bf1216be04682487bafb71d8061d71d1a11519386f6cf27d5a6"
+    },
+    {
+      "path": "public/images/arts/miscellaneous/image_c47ce748.png",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\miscellaneous\\image_c47ce748.png",
+      "sha256": "efb189e5ce4a89b3ed6b6a65b50c145266874ff17a6bc74f6e1a7eb0b05f6d42"
+    },
+    {
+      "path": "public/images/arts/miscellaneous/IMG_3846.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\miscellaneous\\IMG_3846.jpg",
+      "sha256": "90440a9758c93fc1b4b7b0d7c534281d6b73c36a68d9e612e1f2edd334cdf574"
+    },
+    {
+      "path": "public/images/arts/miscellaneous/IMG_3872.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\miscellaneous\\IMG_3872.jpg",
+      "sha256": "f676f559ee12357baa7ecf2df11bfe63049b9f0b3044af518f717d7b8f41a667"
+    },
+    {
+      "path": "public/images/arts/miscellaneous/IMG_3873.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\miscellaneous\\IMG_3873.jpg",
+      "sha256": "de2e06c9e261244e3abeaf12b489808e309a7fde2896eb5861db4d4b82398798"
+    },
+    {
+      "path": "public/images/arts/miscellaneous/IMG_3874.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\miscellaneous\\IMG_3874.jpg",
+      "sha256": "664d961adfbe63cddb57164beb78c5c4af993d775f1cdfbe27592a3f08616fec"
+    },
+    {
+      "path": "public/images/arts/miscellaneous/IMG_3875.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\miscellaneous\\IMG_3875.jpg",
+      "sha256": "c7d27b6c380adbfbce224c52db3de20888608206806014ade843b74d68bfda40"
+    },
+    {
+      "path": "public/images/arts/miscellaneous/IMG_3876.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\miscellaneous\\IMG_3876.jpg",
+      "sha256": "f5a64a57f1767ff42a7e50c7a3f862d4a1b106226830b2cc698a3689e0a2469c"
+    },
+    {
+      "path": "public/images/arts/miscellaneous/manorama.JPG",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\miscellaneous\\manorama.JPG",
+      "sha256": "d42c3dd919ac974b9a3e8bfdc2f696986525c58e187d0e5c63bd72a9e99e4f83"
+    },
+    {
+      "path": "public/images/arts/miscellaneous/Radha Krishna.JPG",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\miscellaneous\\Radha Krishna.JPG",
+      "sha256": "4ee35ab0afdc967603948dad26414221c36db6ac78e565f53eefb970e4b34866"
+    },
+    {
+      "path": "public/images/arts/miscellaneous/untitled_by_mnorma_d3gqkmz.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\miscellaneous\\untitled_by_mnorma_d3gqkmz.jpg",
+      "sha256": "dc26a4e8f5f3a8bbb8fd3a49a89316102cd6579f49b3182b86e13c3990d24eda"
+    },
+    {
+      "path": "public/images/arts/old-master-copy/__by_mnorma_d4k2sns.JPG",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\old-master-copy\\__by_mnorma_d4k2sns.JPG",
+      "sha256": "2bd25cfe47b2db76a02303acc511bbb2a1524e715592e61616949c5de33652e9"
+    },
+    {
+      "path": "public/images/arts/old-master-copy/green2.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\old-master-copy\\green2.jpg",
+      "sha256": "7ae25efd2320357be39ca5017368572a4bf25aa871ba7ed26342047b38eb5c6c"
+    },
+    {
+      "path": "public/images/arts/old-master-copy/landscapes_by_mnorma.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\old-master-copy\\landscapes_by_mnorma.jpg",
+      "sha256": "1b64057e5e4f6c41d109147a45d3f01e32b6aaea9638abcfc51e729240070b6e"
+    },
+    {
+      "path": "public/images/arts/old-master-copy/landscapes_by_mnorma_d3gpwbi.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\old-master-copy\\landscapes_by_mnorma_d3gpwbi.jpg",
+      "sha256": "8c55619e97190363784f6c2a2ce623539cf0a85b34008913cf910eecc36ba0e1"
+    },
+    {
+      "path": "public/images/arts/portraits/000039.png",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\portraits\\000039.png",
+      "sha256": "10da8851a2ea937ef0c7dba21f2c5881d1ae479835486e197cca90d8139bb96b"
+    },
+    {
+      "path": "public/images/arts/portraits/00010.png",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\portraits\\00010.png",
+      "sha256": "e563ddc03164c2a775c377539a0a6a1bc756ff2d88c42bba6ef9cd041b061d53"
+    },
+    {
+      "path": "public/images/arts/portraits/00012.png",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\portraits\\00012.png",
+      "sha256": "efefc2e4c8c44510be7697d7f029edaa50bd6c68ceab7522d3c181cf9de8497b"
+    },
+    {
+      "path": "public/images/arts/portraits/00013.png",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\portraits\\00013.png",
+      "sha256": "d0411eeb0143f474a87b9415ffc50640da8c64452e0c973735dfecdfc0c00628"
+    },
+    {
+      "path": "public/images/arts/portraits/00021.jpeg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\portraits\\00021.jpeg",
+      "sha256": "5ff26057513d3a26cf286ba04d2b8e2169c2fd8466e3920d909ab81d6e62fa51"
+    },
+    {
+      "path": "public/images/arts/portraits/00031.png",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\portraits\\00031.png",
+      "sha256": "c0162c0617dab56c192df484742a5ad19fed03eb25b24df326b335d47d06f91e"
+    },
+    {
+      "path": "public/images/arts/portraits/000320.jpeg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\portraits\\000320.jpeg",
+      "sha256": "a07f8407d68444e254027d0d62bad30eb75c62cae2f2fab9d378516410ef4ba1"
+    },
+    {
+      "path": "public/images/arts/portraits/00033.png",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\portraits\\00033.png",
+      "sha256": "0135a41b98a9a834f89c8f44ba4e837edf603059f4756c20b8e8aaf6a06da30a"
+    },
+    {
+      "path": "public/images/arts/portraits/00036.png",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\portraits\\00036.png",
+      "sha256": "3e7ad04a170abd7bfb9657f626d7e44f485132d6ca4dbbb775c669c8465fd7af"
+    },
+    {
+      "path": "public/images/arts/portraits/00038(1).png",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\portraits\\00038(1).png",
+      "sha256": "f0bcdef2e6c6b4257a5dd64e23ec49ed112b29c9aa9f74894fc6b4520da34441"
+    },
+    {
+      "path": "public/images/arts/portraits/00038.png",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\portraits\\00038.png",
+      "sha256": "1f278ea0774d29e54db0ee6d14717ff557839ab330888efbb98c6089abc21f70"
+    },
+    {
+      "path": "public/images/arts/portraits/00041.png",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\portraits\\00041.png",
+      "sha256": "487f604a332e093c3aa8a9cbd2ff8173c1021f0617057081b085a9745714703f"
+    },
+    {
+      "path": "public/images/arts/portraits/0005.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\portraits\\0005.jpg",
+      "sha256": "9142b4c36a30a4aa2b961c086423c863bcafbaf0b87b7a88cc810c8e42565da7"
+    },
+    {
+      "path": "public/images/arts/portraits/0037.png",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\portraits\\0037.png",
+      "sha256": "3b317f51b73659d872c63d8c9c0d64f386dbeff1428a018c35c71a9b3df92347"
+    },
+    {
+      "path": "public/images/arts/portraits/1506915_653705644691654_1990609488_n.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\portraits\\1506915_653705644691654_1990609488_n.jpg",
+      "sha256": "7bfb2c3c2c7454c39f72ad6d558164139e8f0c680ed431268635d299a1c7742e"
+    },
+    {
+      "path": "public/images/arts/portraits/chester_by_mnorma_d.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\portraits\\chester_by_mnorma_d.jpg",
+      "sha256": "c77f6255e0d43365a3ad06038933f06bffdaee17a023cfd1d2623c68a92590c4"
+    },
+    {
+      "path": "public/images/arts/portraits/dddDSCF3498.JPG",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\portraits\\dddDSCF3498.JPG",
+      "sha256": "a9ae9c73a450c343c5af9d02540a45cbffdf18d0cb5e54966f8a1e9af47a7286"
+    },
+    {
+      "path": "public/images/arts/portraits/halle0berry copy.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\portraits\\halle0berry copy.jpg",
+      "sha256": "747a4a13e07184bbbbafad99c8f48f6580fb6adec34331de5fac16d81b593fbb"
+    },
+    {
+      "path": "public/images/arts/portraits/IMG_20160119_180552043.JPG",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\portraits\\IMG_20160119_180552043.JPG",
+      "sha256": "0c684f20757eb50583d005c49ac5874b8b87b14e596014482ec1dd7f9d9c938e"
+    },
+    {
+      "path": "public/images/arts/portraits/IMG_20160727_221512999.JPG",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\portraits\\IMG_20160727_221512999.JPG",
+      "sha256": "bd26fd3cb304a53618b72e780446216d281ca398606245ca8e66d10b099cecd3"
+    },
+    {
+      "path": "public/images/arts/portraits/IMG_20160729_175742490.JPG",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\portraits\\IMG_20160729_175742490.JPG",
+      "sha256": "bf13330eac3faff0e783aafcb5dfbe7e8de197113bf881253d9a2d2c6035973b"
+    },
+    {
+      "path": "public/images/arts/portraits/IMG_20171119_134420752.JPG",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\portraits\\IMG_20171119_134420752.JPG",
+      "sha256": "8d0eb5251d14a7bdb053676f3a0afb3a470056cff046d6855c5970ea97619948"
+    },
+    {
+      "path": "public/images/arts/portraits/IMG_20171124_195859209.JPG",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\portraits\\IMG_20171124_195859209.JPG",
+      "sha256": "c61d4a1a0c87153b1c8c85a04c4f35343dc55ad424b8b26e29df9ef4c630423c"
+    },
+    {
+      "path": "public/images/arts/portraits/IMG_20221105_205940_227.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\portraits\\IMG_20221105_205940_227.jpg",
+      "sha256": "df114e041dc75c823a5e7eb7ac4fa1d9c1c959efd886e9789409d71d7536128d"
+    },
+    {
+      "path": "public/images/arts/portraits/jbj.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\portraits\\jbj.jpg",
+      "sha256": "bb01522178baff382d3eba925fa4bd36aae6cca3b9e4fddb5775ac1f04de8980"
+    },
+    {
+      "path": "public/images/arts/portraits/mike_shinoda.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\portraits\\mike_shinoda.jpg",
+      "sha256": "d38c0da6aa90f20a4af58e9f854dc90620f2ea62ac4963b82e2be07fb4d39554"
+    },
+    {
+      "path": "public/images/arts/portraits/severus_snape.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\portraits\\severus_snape.jpg",
+      "sha256": "82e18517dd644dadc54a0d920ea7df8ead8bdc12f9767da2e3ddf8d2a2ffe64c"
+    },
+    {
+      "path": "public/images/arts/portraits/shinoda_11_.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\portraits\\shinoda_11_.jpg",
+      "sha256": "cacf42d6573b95aafa6bb93fdef03e85a885ed094b9bec19a6d0a9558f5d9646"
+    },
+    {
+      "path": "public/images/arts/portraits/the_good_by_mnorma_d47yv4r.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\portraits\\the_good_by_mnorma_d47yv4r.jpg",
+      "sha256": "0dfb930ba096e98d01fdefe001eb008623d7d9b16fd3e2392d6d0d343216778f"
+    },
+    {
+      "path": "public/images/arts/student-works/0011.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\student-works\\0011.jpg",
+      "sha256": "eb72aca124859b50f68db9e50946e71837c3986ece5881ea7735723e0d68d8c4"
+    },
+    {
+      "path": "public/images/arts/student-works/0012.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\student-works\\0012.jpg",
+      "sha256": "bec1e9d122dffec4beff484e462c33f0c139924eb7668f6865e95e384af6a1b7"
+    },
+    {
+      "path": "public/images/arts/student-works/0013.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\student-works\\0013.jpg",
+      "sha256": "37fb1d9f6273853c4f771aaa52fca199bad5b3f964fadfc972c4a1c748e2fcb0"
+    },
+    {
+      "path": "public/images/arts/student-works/0014.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\student-works\\0014.jpg",
+      "sha256": "a062184dc25b9959ab8f065810f01c244079bf319dd8a2265864586c1f1da5a4"
+    },
+    {
+      "path": "public/images/arts/student-works/0015.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\student-works\\0015.jpg",
+      "sha256": "74af1e6dc59b2e99dff7ba561befb4dcedc8f99e0cb5a50049850e0141395d41"
+    },
+    {
+      "path": "public/images/arts/student-works/0016.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\student-works\\0016.jpg",
+      "sha256": "78c8a117d07d455a2b28288a54f3d89845e482742b1aac94ef8da20997687768"
+    },
+    {
+      "path": "public/images/arts/student-works/0017.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\student-works\\0017.jpg",
+      "sha256": "898b1ceb0d18f4e4a2eab89bdeba154da7288d8a4e76b361e1b6049a4bac5995"
+    },
+    {
+      "path": "public/images/arts/student-works/stu-work.jpeg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\student-works\\stu-work.jpeg",
+      "sha256": "869d870a67e2098d209aa138799268ec27b79e32e68984fa496322a595674df8"
+    },
+    {
+      "path": "public/images/arts/student-works/WhatsApp Image 2025-06-18 at 17.23.57_8684abb8.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\student-works\\WhatsApp Image 2025-06-18 at 17.23.57_8684abb8.jpg",
+      "sha256": "a4acfc4f940f37e52da41fccf6fd23327c6ae7f17c76f767636598eeb79e51e5"
+    },
+    {
+      "path": "public/images/arts/student-works/WhatsApp Image 2025-06-18 at 17.23.57_b9dbac2c.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\student-works\\WhatsApp Image 2025-06-18 at 17.23.57_b9dbac2c.jpg",
+      "sha256": "ff5fa9cb7befc988dc06d8325ca55a445d948ca1c0369908477c5f1d0c948507"
+    },
+    {
+      "path": "public/images/arts/student-works/WhatsApp Image 2025-06-18 at 17.23.58_5ce6fabd.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\student-works\\WhatsApp Image 2025-06-18 at 17.23.58_5ce6fabd.jpg",
+      "sha256": "8a82cad5ec017db0d7dbd290b0e8db0649fccda1b661b0a4021de913fac1eebf"
+    },
+    {
+      "path": "public/images/arts/student-works/WhatsApp Image 2025-06-18 at 17.23.58_f97c665d.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\student-works\\WhatsApp Image 2025-06-18 at 17.23.58_f97c665d.jpg",
+      "sha256": "4324055a436f93a2e682a5da77bfe21f89690c8149a1aeda436597e41dd2e60d"
+    },
+    {
+      "path": "public/images/arts/wall-arts/001.jpeg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\wall-arts\\001.jpeg",
+      "sha256": "acfc64741e21658dbc406982a2c135cd39a58c25512ca2aade9e91bd4f3d50bc"
+    },
+    {
+      "path": "public/images/arts/wall-arts/002.jpeg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\wall-arts\\002.jpeg",
+      "sha256": "e8545faa985f312e1eab75c07d9aa5c944c26baf4854661330479c1050726c00"
+    },
+    {
+      "path": "public/images/arts/wall-arts/003.jpeg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\wall-arts\\003.jpeg",
+      "sha256": "d98ce62f0803eed9e4ae8e6d7bdc021547d4ab50331b17cc29193f811ab3b5e5"
+    },
+    {
+      "path": "public/images/arts/wall-arts/004.jpeg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\arts\\wall-arts\\004.jpeg",
+      "sha256": "3380bd6f20247abba3c512b09b99148efd133ee6da1e333fd2bd7a95a8e17087"
+    },
+    {
+      "path": "public/images/steel/others-project-images/ballroom-entrance-door-frame.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\others-project-images\\ballroom-entrance-door-frame.jpg",
+      "sha256": "53320e9578b991aaa1345c15d76b24220c4ca0b33248256d8079d9384245e31a"
+    },
+    {
+      "path": "public/images/steel/others-project-images/bronze-column-joint-detail.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\others-project-images\\bronze-column-joint-detail.jpg",
+      "sha256": "f4922b00b68c1d84a88596ca10ae09fae11f6beea8719698005e936e5503afed"
+    },
+    {
+      "path": "public/images/steel/others-project-images/brushed-brass-door-inlay.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\others-project-images\\brushed-brass-door-inlay.jpg",
+      "sha256": "ebe233bc9bce8f5cbbb8408376aa672ace2825d24501e54b7c835d9e98e27a6a"
+    },
+    {
+      "path": "public/images/steel/others-project-images/brushed-bronze-skirting.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\others-project-images\\brushed-bronze-skirting.jpg",
+      "sha256": "3f1915dd7c21f20b250bb38a1f745c3a3c3d85e8797127c60779053cbc57c909"
+    },
+    {
+      "path": "public/images/steel/others-project-images/brushed-steel-skirting-joint.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\others-project-images\\brushed-steel-skirting-joint.jpg",
+      "sha256": "34f99e7e790b92cbc52a6cd64dbf2391bf913115bff6c7f1fbe60bf36ffa1877"
+    },
+    {
+      "path": "public/images/steel/others-project-images/checkout-counter-trim.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\others-project-images\\checkout-counter-trim.jpg",
+      "sha256": "69742ed2c5a0e355708bf1a4fb59848cef4cbd9b36ed978d0126b46783b55d1f"
+    },
+    {
+      "path": "public/images/steel/others-project-images/curved-atrium-balustrade.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\others-project-images\\curved-atrium-balustrade.jpg",
+      "sha256": "73c1571a2352fb0f6232ebbe239b81550601deee67a14ef099a4bcf16647df8f"
+    },
+    {
+      "path": "public/images/steel/others-project-images/custom-bar-glass-rack.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\others-project-images\\custom-bar-glass-rack.jpg",
+      "sha256": "6ea6a7f52a8da11a967c759231712410334507e260d00b889ebbc2e9e09fb5e3"
+    },
+    {
+      "path": "public/images/steel/others-project-images/custom-staircase-stringer.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\others-project-images\\custom-staircase-stringer.jpg",
+      "sha256": "e149c41817307fa132d6f4e96456b2ea4951921b7f385c77ffb852c213a3557d"
+    },
+    {
+      "path": "public/images/steel/others-project-images/decorative-mesh-partition.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\others-project-images\\decorative-mesh-partition.jpg",
+      "sha256": "5d36c993b323a8ed6b884f73285ea3192012a0dc478de9a23be07b54f5b29b74"
+    },
+    {
+      "path": "public/images/steel/others-project-images/departure-hall-portal-frame.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\others-project-images\\departure-hall-portal-frame.jpg",
+      "sha256": "ef2e497e1a9c9dfaccb38a0a9cb2e3093c92efc110aa3548e738f9e167abe0e1"
+    },
+    {
+      "path": "public/images/steel/others-project-images/directional-signage-pylon.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\others-project-images\\directional-signage-pylon.jpg",
+      "sha256": "e79437f5edacc090227095e76e4baa8f6c6aef17e1f00ac60f8ad808f5d19ac8"
+    },
+    {
+      "path": "public/images/steel/others-project-images/elevator-door-jamb-gold.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\others-project-images\\elevator-door-jamb-gold.jpg",
+      "sha256": "7b334f2434210c013c0d2d44af011d249febe751dbd6a95e65e56c6717cea7f4"
+    },
+    {
+      "path": "public/images/steel/others-project-images/escalator-soffit-cladding.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\others-project-images\\escalator-soffit-cladding.jpg",
+      "sha256": "43964a53756c64144cceee97b1fce20dcf34cbfde4d924c04154fe1ea26dc45d"
+    },
+    {
+      "path": "public/images/steel/others-project-images/glass-railing-shoe-cover.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\others-project-images\\glass-railing-shoe-cover.jpg",
+      "sha256": "a878ac7713d958d699c7177b2d3fe8c0a2d2ae3d74ea13c2a07c58b0f2f25f6a"
+    },
+    {
+      "path": "public/images/steel/others-project-images/lobby-portal-framing.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\others-project-images\\lobby-portal-framing.jpg",
+      "sha256": "b3d408812f9c80baf8f4aec2d6898b2f224a50c8707e0de3d7e54d05736f024d"
+    },
+    {
+      "path": "public/images/steel/others-project-images/lobby-wall-niche-gold.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\others-project-images\\lobby-wall-niche-gold.jpg",
+      "sha256": "f929e7354caf225b711718f9eb538f3d5fc375881d437f8b0945710a48618dca"
+    },
+    {
+      "path": "public/images/steel/others-project-images/lounge-brass-reveal-detail.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\others-project-images\\lounge-brass-reveal-detail.jpg",
+      "sha256": "5071846c9f125fc2850e3708e3ab5fc4436761db1f4debd846d0e1b02c535c08"
+    },
+    {
+      "path": "public/images/steel/others-project-images/lounge-wall-niche-accents.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\others-project-images\\lounge-wall-niche-accents.jpg",
+      "sha256": "417276b593f1e8b1341218b2bab89881832bd66ab35e40feb2026712a0dca980"
+    },
+    {
+      "path": "public/images/steel/others-project-images/mirror-gold-wall-profile.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\others-project-images\\mirror-gold-wall-profile.jpg",
+      "sha256": "0587971b5669173bfedc1bd2a16f2c5f7e7dd3cb9b3a7959474825fc05e4e6fd"
+    },
+    {
+      "path": "public/images/steel/others-project-images/outdoor-steel-canopy.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\others-project-images\\outdoor-steel-canopy.jpg",
+      "sha256": "e585a3e0733bd9895d0e6391dcea6ec438046906a81f99034bd73b716c0644b8"
+    },
+    {
+      "path": "public/images/steel/others-project-images/perforated-acoustic-ceiling.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\others-project-images\\perforated-acoustic-ceiling.jpg",
+      "sha256": "c76dc82b68854d52e413a4d9ec33c35ec1c04fe70ef53f9c531af81bd2c9ddbc"
+    },
+    {
+      "path": "public/images/steel/others-project-images/reception-desk-brass-trim.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\others-project-images\\reception-desk-brass-trim.jpg",
+      "sha256": "fbede58a8ad96484fd41000e54923fb60ebcb14a8e70c4adbc6914f9fefa30e6"
+    },
+    {
+      "path": "public/images/steel/others-project-images/recessed-ceiling-trim-gold.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\others-project-images\\recessed-ceiling-trim-gold.jpg",
+      "sha256": "9c3f1a4207403b6cb65533c4734a46fa6e2ef59bd829759bc3cb323cd2ae439e"
+    },
+    {
+      "path": "public/images/steel/others-project-images/slotted-air-grille.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\others-project-images\\slotted-air-grille.jpg",
+      "sha256": "3be9fd077e460a749abeee2eca076e960a8d0e6794f87c05d3bbd4d7ff5fd9ee"
+    },
+    {
+      "path": "public/images/steel/others-project-images/spa-pool-stainless-trim.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\others-project-images\\spa-pool-stainless-trim.jpg",
+      "sha256": "82ff8f9d1572c5b77e1c29c569f7ab47ccd83fa3f602ef17b98fc625103cf11d"
+    },
+    {
+      "path": "public/images/steel/others-project-images/stainless-steel-escalator-sash.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\others-project-images\\stainless-steel-escalator-sash.jpg",
+      "sha256": "95c64672ea7e6b90db33884ecbcb76f792cc0cc017ddefb98d5d89bb8dd7e0ae"
+    },
+    {
+      "path": "public/images/steel/others-project-images/suite-room-divider-brass.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\others-project-images\\suite-room-divider-brass.jpg",
+      "sha256": "ae6882721992ecfe038b7c66aac31abc58a0fefbfbcf0cbe38991b0ec5329dea"
+    },
+    {
+      "path": "public/images/steel/others-project-images/t2-bamboo-column-collar.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\others-project-images\\t2-bamboo-column-collar.jpg",
+      "sha256": "71ba6a92349d030316c66a7cdf16237b0795ec20c3b32f742014c0573143a6ea"
+    },
+    {
+      "path": "public/images/steel/others-project-images/t2-garden-steel-planter.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\others-project-images\\t2-garden-steel-planter.jpg",
+      "sha256": "709a8cb369fbfd8a43d66676fd87f4018dda1f778c50020b23604ff962cef59b"
+    },
+    {
+      "path": "public/images/steel/others-project-images/vanity-counter-metal-frame.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\others-project-images\\vanity-counter-metal-frame.jpg",
+      "sha256": "c45262a387290b07048b30ca0b4b2e0497990133260b5ea8553a28845fb045d4"
+    },
+    {
+      "path": "public/images/steel/projects/bangalore-t1-airport/WhatsApp Image 2026-07-10 at 10.00.56 AM (2).jpeg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\bangalore-t1-airport\\WhatsApp Image 2026-07-10 at 10.00.56 AM (2).jpeg",
+      "sha256": "4c53c09f93b98d4968b8a8de77c2d7e7fe67dec73832c1dc6c6ecd6b162e11ef"
+    },
+    {
+      "path": "public/images/steel/projects/bangalore-t1-airport/WhatsApp Image 2026-07-10 at 9.57.18 AM (1).jpeg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\bangalore-t1-airport\\WhatsApp Image 2026-07-10 at 9.57.18 AM (1).jpeg",
+      "sha256": "ce81884a98b095a544ea3cc9e934c68b8a3dc4a356123650b65dcfe97f501576"
+    },
+    {
+      "path": "public/images/steel/projects/bangalore-t1-airport/WhatsApp Image 2026-07-10 at 9.57.18 AM.jpeg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\bangalore-t1-airport\\WhatsApp Image 2026-07-10 at 9.57.18 AM.jpeg",
+      "sha256": "d57dd488a13cb080dafc7b7a64bff020f38dd568623dded786482b3d991f78c7"
+    },
+    {
+      "path": "public/images/steel/projects/bangalore-t1-airport/WhatsApp Image 2026-07-10 at 9.57.19 AM (1).jpeg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\bangalore-t1-airport\\WhatsApp Image 2026-07-10 at 9.57.19 AM (1).jpeg",
+      "sha256": "bf57ca1a2dcf112580182c03c73aed734f2f2d0bb5481ef1b8c16289af39a93f"
+    },
+    {
+      "path": "public/images/steel/projects/bangalore-t1-airport/WhatsApp Image 2026-07-10 at 9.57.19 AM.jpeg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\bangalore-t1-airport\\WhatsApp Image 2026-07-10 at 9.57.19 AM.jpeg",
+      "sha256": "246ec8c7e5d1e82fdd44542a4cbca25f7e012c8440b2f4d68b6a75c503922f1b"
+    },
+    {
+      "path": "public/images/steel/projects/bangalore-t2-airport/IMG-20260708-WA0074.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\bangalore-t2-airport\\IMG-20260708-WA0074.jpg",
+      "sha256": "d345636df733bfd5d4cffd0bbdf0b75d13fc6b286d7e7d71d8ac7ca7b5505b50"
+    },
+    {
+      "path": "public/images/steel/projects/bangalore-t2-airport/IMG-20260708-WA0075.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\bangalore-t2-airport\\IMG-20260708-WA0075.jpg",
+      "sha256": "9c3f1a4207403b6cb65533c4734a46fa6e2ef59bd829759bc3cb323cd2ae439e"
+    },
+    {
+      "path": "public/images/steel/projects/bangalore-t2-airport/IMG-20260708-WA0076.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\bangalore-t2-airport\\IMG-20260708-WA0076.jpg",
+      "sha256": "05a960cea51046111ec681e1f589149f8a448a620ae1fdf9f54530bc7d665aaf"
+    },
+    {
+      "path": "public/images/steel/projects/bangalore-t2-airport/IMG-20260708-WA0077.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\bangalore-t2-airport\\IMG-20260708-WA0077.jpg",
+      "sha256": "dbfcc46c5ebcf60b7689cdb4212d15ad6e2dfa1ca8e2e38f22140e3cce2c4dc5"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-atrium-balcony.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\Card-lounge-080 t2 bangalore airport\\hotel-atrium-balcony.jpg",
+      "sha256": "5a0017a2e8490a7813edf2ba8f7d0f22158066dfd0947b7e3663199b9c5adc4e"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-bar-metalwork.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\Card-lounge-080 t2 bangalore airport\\hotel-bar-metalwork.jpg",
+      "sha256": "42fe2a0fbee98ff0dbd473a458a216fc5f5f5d2d1c7fc1dc7ccd63dd1690883c"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-buffet-counter.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\Card-lounge-080 t2 bangalore airport\\hotel-buffet-counter.jpg",
+      "sha256": "def0b8b1db9cc6229c74428295be53914a77f1b18934d440e32d82e09bb9ccdd"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-canopy-structure.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\Card-lounge-080 t2 bangalore airport\\hotel-canopy-structure.jpg",
+      "sha256": "7eda61ed712b627e3335d783634e90d75a21d77ae7270ec0f878616dd3771a52"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-ceiling-profiles.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\Card-lounge-080 t2 bangalore airport\\hotel-ceiling-profiles.jpg",
+      "sha256": "ee15b5ca3361ff55fa85e980c38168b2ff4ca192a862778235d7d6321af38fda"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-column-finish.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\Card-lounge-080 t2 bangalore airport\\hotel-column-finish.jpg",
+      "sha256": "4da14349c95496649858f005b4d300e1dbb5ef4fb7ea0da25e143fe7231b8f03"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-corridor-trim.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\Card-lounge-080 t2 bangalore airport\\hotel-corridor-trim.jpg",
+      "sha256": "c45218217ff0ce8232c1ec1d60ee5ab5f07d80a673c57be62374ad9cbd5f8ecd"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-decorative-grilles.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\Card-lounge-080 t2 bangalore airport\\hotel-decorative-grilles.jpg",
+      "sha256": "762d43259554f91a50b90d70c36fb445ffd1dc52f88736c282c4ea610b046298"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-door-frame.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\Card-lounge-080 t2 bangalore airport\\hotel-door-frame.jpg",
+      "sha256": "fb871f4871205f69bd765910db9adb66e727eb4d7faf6514f12d344aeda6b685"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-elevator-cladding.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\Card-lounge-080 t2 bangalore airport\\hotel-elevator-cladding.jpg",
+      "sha256": "654519a034e0055635de0a13d853b77a077d5ddc383b67ef451b592833eec523"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-executive-lounge.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\Card-lounge-080 t2 bangalore airport\\hotel-executive-lounge.jpg",
+      "sha256": "904aa4745edf3a2946c46fe82cdce7f18e066897b85279a913d27bcacc441435"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-facade-trim.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\Card-lounge-080 t2 bangalore airport\\hotel-facade-trim.jpg",
+      "sha256": "fe7d8cb8c223a1a83adad6f35f3d1fc3ae614d160aef112013023953f066525c"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-foyer-accents.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\Card-lounge-080 t2 bangalore airport\\hotel-foyer-accents.jpg",
+      "sha256": "eb43ea3872bfb4fc8db06e45cc0d4b553688c75809965e13579d69993195b591"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-glass-railing.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\Card-lounge-080 t2 bangalore airport\\hotel-glass-railing.jpg",
+      "sha256": "2fbd6cfeb391166ed3b517b6b9693643191a8475539f2ae202982ebc22e68410"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-lift-architrave.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\Card-lounge-080 t2 bangalore airport\\hotel-lift-architrave.jpg",
+      "sha256": "f4e019e16f74281935f8ef38d24963fc43f555d64036c8b0f61da4b05feaab24"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-lobby-atrium.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\Card-lounge-080 t2 bangalore airport\\hotel-lobby-atrium.jpg",
+      "sha256": "1998a9e0c8b837f880f6ae9270de2dadfa636d72706cabb2df528cf90c085b5f"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-lounge-partition.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\Card-lounge-080 t2 bangalore airport\\hotel-lounge-partition.jpg",
+      "sha256": "afb0f1e6cab749854970d58c6cfb6fc3d2ccf8307f1ebc72c662a95c494b822a"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-mezzanine-edge.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\Card-lounge-080 t2 bangalore airport\\hotel-mezzanine-edge.jpg",
+      "sha256": "0c3e34b4beafb52d4351183969a90a68db9bd615f18e417a9532656359c60a69"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-pillar-cladding.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\Card-lounge-080 t2 bangalore airport\\hotel-pillar-cladding.jpg",
+      "sha256": "74ae9b71dc5b834740aed8c247c3bee99fd4a41cfa72c3b9d6cef8b4c733a3fa"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-reception-backdrop.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\Card-lounge-080 t2 bangalore airport\\hotel-reception-backdrop.jpg",
+      "sha256": "65aa6efd04ea76dbaa9b6edd184f99ce15b31c5237425749ccb9a97da45929af"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-skirting-detail.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\Card-lounge-080 t2 bangalore airport\\hotel-skirting-detail.jpg",
+      "sha256": "ba9c916fdad81671a1863dcae6fa90ccfab5f416c63b73ebcd28cb8f1069ff1f"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-spa-metalwork.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\Card-lounge-080 t2 bangalore airport\\hotel-spa-metalwork.jpg",
+      "sha256": "c059dde4fb34418b4bab3ce7153df6df1cbc69c7230b7aa741ecf167a5b7a371"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-staircase-balustrade.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\Card-lounge-080 t2 bangalore airport\\hotel-staircase-balustrade.jpg",
+      "sha256": "cfba4cb3e3a68ee7fbd7a9ef0eb96b77c6afc423a6cd44cc82a6af4b7d12f826"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-suite-partitions.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\Card-lounge-080 t2 bangalore airport\\hotel-suite-partitions.jpg",
+      "sha256": "d345636df733bfd5d4cffd0bbdf0b75d13fc6b286d7e7d71d8ac7ca7b5505b50"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-vanity-frames.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\Card-lounge-080 t2 bangalore airport\\hotel-vanity-frames.jpg",
+      "sha256": "ebe610450a8559c67799753a1140a5241a050307193836b3fd60453efce7c60c"
+    },
+    {
+      "path": "public/images/steel/projects/Card-lounge-080 t2 bangalore airport/hotel-window-reveals.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\Card-lounge-080 t2 bangalore airport\\hotel-window-reveals.jpg",
+      "sha256": "c3124936274cf6fc18a9a8ba7ad9319e4e15bb5147c1d2c8df3985ec4037213b"
+    },
+    {
+      "path": "public/images/steel/projects/card-lounge-international-airport/1-lounge-divider-screen.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\card-lounge-international-airport\\1-lounge-divider-screen.jpg",
+      "sha256": "71ba6a92349d030316c66a7cdf16237b0795ec20c3b32f742014c0573143a6ea"
+    },
+    {
+      "path": "public/images/steel/projects/card-lounge-international-airport/lounge-accent-lighting.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\card-lounge-international-airport\\lounge-accent-lighting.jpg",
+      "sha256": "ebe233bc9bce8f5cbbb8408376aa672ace2825d24501e54b7c835d9e98e27a6a"
+    },
+    {
+      "path": "public/images/steel/projects/card-lounge-international-airport/lounge-bar-backdrop.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\card-lounge-international-airport\\lounge-bar-backdrop.jpg",
+      "sha256": "5d36c993b323a8ed6b884f73285ea3192012a0dc478de9a23be07b54f5b29b74"
+    },
+    {
+      "path": "public/images/steel/projects/card-lounge-international-airport/lounge-ceiling-canopy.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\card-lounge-international-airport\\lounge-ceiling-canopy.jpg",
+      "sha256": "82ff8f9d1572c5b77e1c29c569f7ab47ccd83fa3f602ef17b98fc625103cf11d"
+    },
+    {
+      "path": "public/images/steel/projects/card-lounge-international-airport/lounge-pillar-cladding.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\card-lounge-international-airport\\lounge-pillar-cladding.jpg",
+      "sha256": "c3b07364a724ba9b4e0986c0accc76027826db00fae62e8e29bf23b725f6c36e"
+    },
+    {
+      "path": "public/images/steel/projects/card-lounge-international-airport/lounge-reception-fascia.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\card-lounge-international-airport\\lounge-reception-fascia.jpg",
+      "sha256": "53320e9578b991aaa1345c15d76b24220c4ca0b33248256d8079d9384245e31a"
+    },
+    {
+      "path": "public/images/steel/projects/card-lounge-international-airport/lounge-wall-paneling.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\card-lounge-international-airport\\lounge-wall-paneling.jpg",
+      "sha256": "c45262a387290b07048b30ca0b4b2e0497990133260b5ea8553a28845fb045d4"
+    },
+    {
+      "path": "public/images/steel/projects/Cooper chimney , Navi Mumbai/WhatsApp Image 2026-07-10 at 10.00.56 AM (1).jpeg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\Cooper chimney , Navi Mumbai\\WhatsApp Image 2026-07-10 at 10.00.56 AM (1).jpeg",
+      "sha256": "b1e73748cccd8194a7d97bafb0b617bea9a79b5288aa5e936f55a102aec47ffa"
+    },
+    {
+      "path": "public/images/steel/projects/Cooper chimney , Navi Mumbai/WhatsApp Image 2026-07-10 at 10.00.56 AM.jpeg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\Cooper chimney , Navi Mumbai\\WhatsApp Image 2026-07-10 at 10.00.56 AM.jpeg",
+      "sha256": "4c53c09f93b98d4968b8a8de77c2d7e7fe67dec73832c1dc6c6ecd6b162e11ef"
+    },
+    {
+      "path": "public/images/steel/projects/Cooper chimney , Navi Mumbai/WhatsApp Image 2026-07-10 at 10.00.57 AM (1).jpeg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\Cooper chimney , Navi Mumbai\\WhatsApp Image 2026-07-10 at 10.00.57 AM (1).jpeg",
+      "sha256": "4ffd278aea4d369af14e0996194d5fd6c525aad9478eb3c76366458bb05f1326"
+    },
+    {
+      "path": "public/images/steel/projects/Cooper chimney , Navi Mumbai/WhatsApp Image 2026-07-10 at 10.00.57 AM (2).jpeg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\Cooper chimney , Navi Mumbai\\WhatsApp Image 2026-07-10 at 10.00.57 AM (2).jpeg",
+      "sha256": "86e8a24a2410b5b6c47e25fc365057c4cb80e24a5eafdf62b8159f159399fd68"
+    },
+    {
+      "path": "public/images/steel/projects/Cooper chimney , Navi Mumbai/WhatsApp Image 2026-07-10 at 10.00.57 AM.jpeg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\Cooper chimney , Navi Mumbai\\WhatsApp Image 2026-07-10 at 10.00.57 AM.jpeg",
+      "sha256": "098df662f680ef43ce52cdc54db15584e5c1dde2613742abf737a8db44302a23"
+    },
+    {
+      "path": "public/images/steel/projects/Cooper chimney , Navi Mumbai/WhatsApp Image 2026-07-10 at 10.00.58 AM (1).jpeg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\Cooper chimney , Navi Mumbai\\WhatsApp Image 2026-07-10 at 10.00.58 AM (1).jpeg",
+      "sha256": "61a0518fc39aaa72fec3130be5044c4f842249152b7c6bfb8ddd66fac4da405c"
+    },
+    {
+      "path": "public/images/steel/projects/Cooper chimney , Navi Mumbai/WhatsApp Image 2026-07-10 at 10.00.58 AM (2).jpeg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\Cooper chimney , Navi Mumbai\\WhatsApp Image 2026-07-10 at 10.00.58 AM (2).jpeg",
+      "sha256": "a885d4f085dae4f060f2ca61abd8574651d84582044e3b7d7710e68384d19a37"
+    },
+    {
+      "path": "public/images/steel/projects/Cooper chimney , Navi Mumbai/WhatsApp Image 2026-07-10 at 10.00.58 AM (3).jpeg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\Cooper chimney , Navi Mumbai\\WhatsApp Image 2026-07-10 at 10.00.58 AM (3).jpeg",
+      "sha256": "76c88ea03948e3506d13e504647191c562d34d9e40858505b4b629ac5f367ce6"
+    },
+    {
+      "path": "public/images/steel/projects/Cooper chimney , Navi Mumbai/WhatsApp Image 2026-07-10 at 10.00.58 AM.jpeg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\Cooper chimney , Navi Mumbai\\WhatsApp Image 2026-07-10 at 10.00.58 AM.jpeg",
+      "sha256": "b708d9a54a63952aa3124a2906c954abf777405c2312c3cd6efe3005dfdd6938"
+    },
+    {
+      "path": "public/images/steel/projects/kempegowda-airport/display-counter.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\kempegowda-airport\\display-counter.jpg",
+      "sha256": "2024df21158455f33d8a3ff8cd1edd0ee1d648af1f81b46bc1b32e0421a89a3a"
+    },
+    {
+      "path": "public/images/steel/projects/kempegowda-airport/entrance-lobby.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\kempegowda-airport\\entrance-lobby.jpg",
+      "sha256": "5387918d2a0c1e20f1249d12dc5c7d479fe12d52b4e2b7ea4ea7b152841e1c15"
+    },
+    {
+      "path": "public/images/steel/projects/kempegowda-airport/feature-wall.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\kempegowda-airport\\feature-wall.jpg",
+      "sha256": "2fd8c4b12ae19f39d706583174bf10dd8de317c01d03da4604c9e324d7b2ef8a"
+    },
+    {
+      "path": "public/images/steel/projects/kempegowda-airport/premium-wall-panel.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\kempegowda-airport\\premium-wall-panel.jpg",
+      "sha256": "7fbea4a33e783d57c233fa3a4211b46648330b7d315730bb019f47c73b1e3d6f"
+    },
+    {
+      "path": "public/images/steel/projects/kempegowda-airport/washroom-cladding.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\kempegowda-airport\\washroom-cladding.jpg",
+      "sha256": "80d6b3f5dbeec9839dffbdca34b99e27b3ffa2645db887d2b580823370789248"
+    },
+    {
+      "path": "public/images/steel/projects/Metal-Decorative-Partition/WhatsApp Image 2026-07-10 at 10.51.28 AM.jpeg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\Metal-Decorative-Partition\\WhatsApp Image 2026-07-10 at 10.51.28 AM.jpeg",
+      "sha256": "b55fa443c00385e5933d785eb5222ab54cafdaa2a0a221409593ab7d8a2f8718"
+    },
+    {
+      "path": "public/images/steel/projects/Metal-Decorative-Partition/WhatsApp Image 2026-07-10 at 10.56.37 AM.jpeg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\Metal-Decorative-Partition\\WhatsApp Image 2026-07-10 at 10.56.37 AM.jpeg",
+      "sha256": "f56c39a7f2cdca06a10b951afd54347ab39f585b286e0fe76c5dbc93bad17e87"
+    },
+    {
+      "path": "public/images/steel/projects/Metal-Decorative-Partition/WhatsApp Image 2026-07-10 at 10.56.38 AM.jpeg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\Metal-Decorative-Partition\\WhatsApp Image 2026-07-10 at 10.56.38 AM.jpeg",
+      "sha256": "1e141bfc677d7340c1f43671e5e05d5340132912e384ef693557fe2f0dd2c3d3"
+    },
+    {
+      "path": "public/images/steel/projects/Metal-Decorative-Partition/WhatsApp Image 2026-07-10 at 11.10.57 AM.jpeg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\Metal-Decorative-Partition\\WhatsApp Image 2026-07-10 at 11.10.57 AM.jpeg",
+      "sha256": "feb508464d13435209b69d49ca44a15bec66ffa685855a7fa9c21eceda464117"
+    },
+    {
+      "path": "public/images/steel/projects/Metal-Decorative-Partition/WhatsApp Image 2026-07-10 at 12.39.40 AM (1).jpeg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\Metal-Decorative-Partition\\WhatsApp Image 2026-07-10 at 12.39.40 AM (1).jpeg",
+      "sha256": "e149c41817307fa132d6f4e96456b2ea4951921b7f385c77ffb852c213a3557d"
+    },
+    {
+      "path": "public/images/steel/projects/prestige-Experience-center/1.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\prestige-Experience-center\\1.jpg",
+      "sha256": "67c67a7fd006b1e13de9898334c49addf89b37be28a93a21fdcfaaef654a3104"
+    },
+    {
+      "path": "public/images/steel/projects/prestige-Experience-center/2.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\prestige-Experience-center\\2.jpg",
+      "sha256": "b4417213447256bd0efbbb62fa22722347183f0f07ed39f0d1fa02cf0cb75b4e"
+    },
+    {
+      "path": "public/images/steel/projects/prestige-Experience-center/3.jpg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\steel\\projects\\prestige-Experience-center\\3.jpg",
+      "sha256": "ef2e497e1a9c9dfaccb38a0a9cb2e3093c92efc110aa3548e738f9e167abe0e1"
+    },
+    {
+      "path": "public/images/gallery/after.jpeg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\gallery\\after.jpeg",
+      "sha256": "80d6b3f5dbeec9839dffbdca34b99e27b3ffa2645db887d2b580823370789248"
+    },
+    {
+      "path": "public/images/gallery/before.jpeg",
+      "to": "D:\\Client Project\\AAKRITI ATELIER\\AAKRITI-ORIGINALS-BACKUP-2026-12-15\\migrated-protected-originals\\images\\gallery\\before.jpeg",
+      "sha256": "fd8c6b75a8e9c1edc85729e999c6adf36c46a503ed64fc564f944755d6b6fcaa"
+    }
+  ],
+  "skipped_items": []
+}

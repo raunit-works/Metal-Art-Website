@@ -2,7 +2,7 @@
 
 import { useState, useRef, useCallback } from 'react';
 import { motion } from 'framer-motion';
-import Image from 'next/image';
+import { getOptimizedImage, getVariantUrl } from '@/lib/image-manifest/loader';
 import { SectionReveal } from '@/components/shared/SectionReveal';
 
 export function BeforeAfterSection() {
@@ -63,15 +63,9 @@ export function BeforeAfterSection() {
             onTouchEnd={handleMouseUp}
           > 
             {/* After Image (Full) */}
-            <Image
-              src="/images/gallery/after.jpeg"
-              alt="Finished metal and wood staircase with handrails in a completed modern interior"
-              fill
-              sizes="(max-width: 1024px) 100vw, 1200px"
-              className="object-cover"
-              draggable={false}
-              loading="lazy"
-            />
+            {(() => { const o=getOptimizedImage('/images/gallery/after.jpeg'); const s=(o?.fullscreen?getVariantUrl(o.fullscreen):undefined)||(o?.thumb?getVariantUrl(o.thumb):undefined)||'/images-optimized/gallery/after__w1156.webp'; const ss=o?.variants?.map(v=>`${getVariantUrl(v)} ${v.width}w`).join(', '); return (
+            <img src={s} srcSet={ss} alt="Finished metal and wood staircase with handrails in a completed modern interior" sizes="(max-width: 1024px) 100vw, 1200px" className="absolute inset-0 w-full h-full object-cover" draggable={false} loading="lazy" decoding="async" />
+            ); })()}
 
             {/* Before Image (Clipped) */}
             <div
@@ -82,15 +76,9 @@ export function BeforeAfterSection() {
                 className="absolute inset-y-0 left-0 h-full"
                 style={{ width: sliderPosition > 0 ? `${(100 / sliderPosition) * 100}%` : '100%' }}
               >
-                <Image
-                  src="/images/gallery/before.jpeg"
-                  alt="Raw steel structural staircase frame under construction before final architectural finish"
-                  fill
-                  sizes="(max-width: 1024px) 100vw, 1200px"
-                  className="object-cover"
-                  draggable={false}
-                  loading="lazy"
-                />
+                {(() => { const o=getOptimizedImage('/images/gallery/before.jpeg'); const s=(o?.fullscreen?getVariantUrl(o.fullscreen):undefined)||(o?.thumb?getVariantUrl(o.thumb):undefined)||'/images-optimized/gallery/before__w1280.webp'; const ss=o?.variants?.map(v=>`${getVariantUrl(v)} ${v.width}w`).join(', '); return (
+                <img src={s} srcSet={ss} alt="Raw steel structural staircase frame under construction before final architectural finish" sizes="(max-width: 1024px) 100vw, 1200px" className="absolute inset-0 w-full h-full object-cover" draggable={false} loading="lazy" decoding="async" />
+                ); })()}
               </div>
             </div>
 
